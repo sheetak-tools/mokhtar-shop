@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#123B2E">
-<title>مُختار — حاجات مختارة للبيت والموبايل</title>
-<meta name="description" content="متجر مصري بيختار عدد محدود من المنتجات: أدوات منزلية، إكسسوارات موبايل، أدوات مكتبية. دفع عند الاستلام وتوصيل لكل مصر.">
+<title>مُختار — اختيارات للبيت والموبايل والمكتب</title>
+<meta name="description" content="مُختار: اختيارات قليلة ومجرّبة للبيت والموبايل والمكتب، بكلام واضح، والشراء من المتجر الأصلي مباشرة.">
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxOCIgZmlsbD0iIzEyM0IyRSIvPjxwYXRoIGQ9Ik0xOCAzMGgyOGwtNCAyMEgyMnoiIGZpbGw9IiNDOTdCMkIiLz48cGF0aCBkPSJNMjQgMzBhOCA4IDAgMCAxIDE2IDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0Y1RUJERCIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4=">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -131,338 +131,248 @@ footer a{font-weight:600}
 .toast.on{opacity:1;transform:none}
 .back{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:700;color:var(--ink2);margin:12px 0 0}
 
+/* ===== نسخة الأفلييت ===== */
+.cartbtn{background:var(--ink);color:#fff;padding:9px 15px;border-radius:999px;font-size:14px;font-weight:700}
+.badge.src{background:var(--ink2);font-size:11px;font-weight:700;color:#fff;padding:4px 9px;border-radius:999px;position:absolute;top:9px;inset-inline-start:9px}
+.badge.ownb{background:var(--acc)}
+.cardp .cap{font-size:12.5px;color:#5A6B62;line-height:1.6;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cardp .go{margin-top:auto;padding-top:8px;font-size:12.5px;font-weight:800;color:var(--acc);display:flex;align-items:center;gap:5px}
+.cardp.own{border-color:#D9C6A6;background:#FFFDF8}
+.disclose{display:flex;gap:9px;align-items:flex-start;background:#F2EEE3;border:1px dashed #D8CDB4;border-radius:14px;padding:11px 13px;font-size:12.5px;color:#4A5A52;line-height:1.7;margin:16px 0}
+.disclose svg{flex:0 0 auto;margin-top:2px}
+.disclose a{color:var(--acc);font-weight:700;white-space:nowrap}
+.why{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;margin:0 0 16px;font-size:13.5px;color:#3D4F47}
+.why b{display:block;font-size:13px;color:var(--ink);margin-bottom:3px}
+.pd .btn.alt{margin-top:2px}
+.fdis{font-size:12px;color:#7A8A82;margin:6px 0 8px;line-height:1.7}
+
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap row">
   <a class="brand" href="#/"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxOCIgZmlsbD0iIzEyM0IyRSIvPjxwYXRoIGQ9Ik0xOCAzMGgyOGwtNCAyMEgyMnoiIGZpbGw9IiNDOTdCMkIiLz48cGF0aCBkPSJNMjQgMzBhOCA4IDAgMCAxIDE2IDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0Y1RUJERCIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4=" alt="">مُختار</a>
   <div class="spacer"></div>
-  <a class="cartbtn" href="#/cart">السلة <span class="n" id="cartn" style="display:none">0</span></a>
+  <a class="cartbtn" href="#/ours">منتجاتنا</a>
 </div></header>
 
 <main class="wrap" id="app"></main>
 
 <footer><div class="wrap">
   <div class="fl">
-    <a href="#/page/shipping">الشحن والتوصيل</a>
-    <a href="#/page/returns">الاستبدال والاسترجاع</a>
+    <a href="#/page/how">إزاي بنكسب</a>
     <a href="#/page/privacy">الخصوصية</a>
     <a href="#/page/about">مين إحنا</a>
+    <a href="#/ours">منتجاتنا</a>
   </div>
-  <div>© 2026 مُختار — كل الحقوق محفوظة. الأسعار بالجنيه المصري.</div>
+  <div class="fdis">بناخد عمولة من المتجر الأصلي من غير ما نزيد سعر العميل.</div>
+  <div>© 2026 مُختار — كل الحقوق محفوظة.</div>
 </div></footer>
 
 <script>
 // بيانات المتجر — كل حاجة هنا بتتعدل من غير ما تلمس الكود
 const STORE = {
   name: "مُختار",
-  tagline: "حاجات مختارة للبيت والموبايل — سعر واضح وتوصيل لكل مصر",
-  // ⚠️ بدّل الرقم ده برقم واتساب المتجر (بصيغة دولية من غير +)
-  whatsapp: "201000000000",
-  freeShippingOver: 1200,
-  codFee: 0,
-  zones: [
-    { id: "cairo",   name: "القاهرة والجيزة",        fee: 75 },
-    { id: "alex",    name: "الإسكندرية والبحيرة",     fee: 80 },
-    { id: "delta",   name: "الدلتا والقناة",          fee: 85 },
-    { id: "upper1",  name: "الصعيد القريب (بني سويف - أسيوط)", fee: 95 },
-    { id: "upper2",  name: "الصعيد البعيد ومطروح",    fee: 105 },
-    { id: "sinai",   name: "سيناء والوادي الجديد",    fee: 115 }
-  ]
+  tagline: "بنختار حاجات نستخدمها فعلاً، ونحوّلك على مكان الشراء الرسمي.",
+  // سطر الشفافية — لازم يفضل ظاهر
+  disclosure: "إحنا بناخد عمولة صغيرة من المتجر الأصلي لما تشتري من لينكنا، والسعر اللي بتدفعه هو نفسه اللي على المتجر من غير أي زيادة.",
+  partners: {
+    noon:  { name: "نون",   search: "https://www.noon.com/egypt-ar/search/?q=" },
+    jumia: { name: "جوميا", search: "https://www.jumia.com.eg/catalog/?q=" }
+  }
 };
 
 const CATS = [
-  { id: "home",   name: "أدوات منزلية ومطبخ", icon: "🍳" },
-  { id: "mobile", name: "إكسسوارات موبايل",   icon: "📱" },
-  { id: "office", name: "أدوات مكتبية",        icon: "📓" },
-  { id: "care",   name: "عناية شخصية",         icon: "🧴" },
-  { id: "tools",  name: "أدوات ومستلزمات",     icon: "🔧" }
+  { id: "home",   name: "البيت والمطبخ" },
+  { id: "mobile", name: "إكسسوارات موبايل" },
+  { id: "office", name: "مكتب وشغل" }
 ];
 
+// لينك المنتج: دلوقتي بيوصل لصفحة بحث على المتجر.
+// بعد ما الأفلييت يتفعّل، بنحط هنا اللينك المباشر بتاع العمولة (deep link).
 const PRODUCTS = [
-  { id:1, cat:"home", name:"كاتيل كهرباء ١.٧ لتر ستانلس", price:899, was:1099, img:"kettle.svg",
-    short:"يغلي في ٤ دقايق، فصل أوتوماتيك، وقاعدة دوّارة ٣٦٠°.",
-    specs:["١.٧ لتر — يكفي ٦ أكواب","جسم ستانلس داخلي","٢٢٠٠ وات","ضمان سنة على الموتور"] },
-  { id:2, cat:"home", name:"طاسة تيفلون ٢٤ سم", price:549, was:649, img:"pan.svg",
-    short:"طبقة تيفلون ٣ طبقات، مش بتلزق، وتنفع على كل البوتاجازات.",
-    specs:["قطر ٢٤ سم","قاعدة سميكة ٣ مم","مقبض مش بيسخّن","تنفع غسالة أطباق"] },
-  { id:3, cat:"home", name:"طقم برطمانات تخزين ٣ قطع", price:399, was:469, img:"jars.svg",
-    short:"برطمانات زجاج بغطا محكم — للتوابل والبون والبقوليات.",
-    specs:["٣ مقاسات: ٥٠٠ / ٨٠٠ / ١٢٠٠ مل","زجاج مقاوم للحرارة","غطا سيليكون محكم","تنفع في الفريزر"] },
-  { id:4, cat:"home", name:"رف تخزين أطباق ستانلس", price:289, was:349, img:"rack.svg",
-    short:"بيشيل ٨ أطباق وكوبايات، ومفيش تراكم مياه.",
-    specs:["ستانلس مش بيصدي","صينية تجميع مياه","مقاس ٤٠×٣٠ سم","يتفك ويتنضف بسهولة"] },
-  { id:5, cat:"home", name:"طقم سكاكين ٣ قطع + حامل", price:479, was:579, img:"knives.svg",
-    short:"سكينة كبيرة وصغيرة ومقص تقطيع، ستانلس ومقابض مانعة للانزلاق.",
-    specs:["ستانلس ٤٢٠","حامل خشبي","حدّاد مسبق","غسيل يدوي مفضل"] },
-  { id:6, cat:"home", name:"ممسحة دوّارة مع دلو عصر", price:329, was:399, img:"mop.svg",
-    short:"عصر بالقدم من غير ما تلمس المية، وذراع تلسكوبي.",
-    specs:["ذراع ١٣٠ سم","٢ رأس مايكروفايبر","دلو ٨ لتر","يتفك بالكامل"] },
+  { id:1, cat:"home", name:"كاتيل كهرباء ١.٧ لتر", img:"kettle.svg", store:"noon", q:"electric kettle 1.7",
+    caption:"بيغلي في ٤ دقايق، وبيفصل لوحده. اختار ستانلس من جوه عشان الطعم ما يتغيرش." },
+  { id:2, cat:"home", name:"إير فراير ٥ لتر", img:"airfryer.svg", store:"noon", q:"air fryer 5 liter",
+    caption:"بتوفر زيت ومكان في المطبخ. ٥ لتر يكفي أسرة ٤ أفراد، والسلة اللي بتتفصل أسهل في الغسيل." },
+  { id:3, cat:"home", name:"خلاط يدوي", img:"blender.svg", store:"noon", q:"hand blender",
+    caption:"أسهل من الخلاط الكبير للشوربة والعصير، وبيتشال في درج. خد اللي فيه سرعتين على الأقل." },
+  { id:4, cat:"home", name:"طقم برطمانات تخزين ٣ قطع", img:"jars.svg", store:"noon", q:"glass storage jars set",
+    caption:"للتوابل والبون والبقوليات. الغطا السيليكون هو اللي بيفرق، مش شكل البرطمان." },
+  { id:5, cat:"home", name:"مكنسة عصا لاسلكية", img:"vacuum.svg", store:"noon", q:"cordless stick vacuum",
+    caption:"لتنضيف سريع كل يوم، مش بديل عن المكنسة الكبيرة. بص على مدة البطارية قبل السعر." },
+  { id:6, cat:"home", name:"ممسحة دوّارة مع دلو عصر", img:"mop.svg", store:"noon", q:"spin mop bucket",
+    caption:"العصر بالقدم بيوفر انحناء الظهر. اتأكد إن الذراع تلسكوبي عشان طولك." },
+  { id:7, cat:"home", name:"طقم سكاكين ٣ قطع + حامل", img:"knives.svg", store:"noon", q:"knife set with block",
+    caption:"سكينة كبيرة وصغيرة ومقص تقطيع. الحامل الخشبي بيحمي الحد من الخبط." },
+  { id:8, cat:"home", name:"رف تخزين أطباق ستانلس", img:"rack.svg", store:"noon", q:"dish drying rack stainless",
+    caption:"بيشيل الأطباق والكوبايات في مساحة قليلة. صينية تجميع المية أهم من الشكل." },
 
-  { id:7, cat:"mobile", name:"باور بانك ٢٠٠٠٠ مللي أمبير", price:749, was:899, img:"powerbank.svg",
-    short:"بيشحن الموبايل ٤ مرات، وشاشة بتوريك النسبة الباقية.",
-    specs:["٢٠٠٠٠ مللي أمبير","PD ٢٠ وات + QC٣","مدخل Type-C ومخرجين USB","شاشة نسبة"] },
-  { id:8, cat:"mobile", name:"كابل شحن مضفّر Type-C ١ متر", price:129, was:169, img:"cable.svg",
-    short:"مضفّر ومقاوم للثني — مش بيتقطع عند الرأس زي الرخيص.",
-    specs:["١ متر","شحن ٦٠ وات","نقل بيانات ٤٨٠ ميجا","ضمان استبدال ٣ شهور"] },
-  { id:9, cat:"mobile", name:"شاحن سريع ٢٠ وات", price:279, was:349, img:"charger.svg",
-    short:"حجم صغير ورأس قابل للطي — بياخد الموبايل من ٠ لـ٥٠٪ في نص ساعة.",
-    specs:["٢٠ وات PD","مخرج Type-C","حماية من السخونة","يتوافق مع أندرويد وآيفون"] },
-  { id:10, cat:"mobile", name:"حامل موبايل للعربية", price:189, was:229, img:"holder.svg",
-    short:"بيتثبت على فتحة التكييف وبيمسك الموبايل بإحكام.",
-    specs:["يدور ٣٦٠°","يفتح لحد ٦.٧ بوصة","قاعدة مطاطية","تركيب من غير أدوات"] },
-  { id:11, cat:"mobile", name:"سماعات بلوتوث لاسلكية", price:899, was:1099, img:"earbuds.svg",
-    short:"صوت نضيف ومكالمات واضحة، وعلبة بتشحن ٤ مرات.",
-    specs:["بلوتوث ٥.٣","٦ ساعات + ٢٤ بالعلبة","عزل ضجيج للمكالمات","مقاومة عرق IPX4"] },
-  { id:12, cat:"mobile", name:"سكرين حماية ٩H", price:99, was:129, img:"glass.svg",
-    short:"بيتركب في دقيقة، ومقاوم للخدش والكسر.",
-    specs:["٩H تيمبرد","حواف منحنية","علبة فيها مناديل ومصفاة","مقاسات للموبايلات الشائعة"] },
+  { id:9, cat:"mobile", name:"باور بانك ٢٠٠٠٠ مللي أمبير", img:"powerbank.svg", store:"noon", q:"power bank 20000mah",
+    caption:"بيشحن الموبايل ٤ مرات تقريبًا. خد اللي فيه PD عشان يشحن بسرعة مش بس يشحن." },
+  { id:10, cat:"mobile", name:"كابل شحن مضفّر Type-C", img:"cable.svg", store:"noon", q:"type c braided cable",
+    caption:"المضفّر بيعيش أكتر من العادي عند الرأس. ١ متر كافي للشاحن جنب السرير." },
+  { id:11, cat:"mobile", name:"شاحن سريع ٢٠ وات", img:"charger.svg", store:"noon", q:"20w fast charger type c",
+    caption:"حجم صغير ورأس بيتطبق. ٢٠ وات كفاية للموبايل، ومش محتاج أكتر منه." },
+  { id:12, cat:"mobile", name:"سماعات بلوتوث لاسلكية", img:"earbuds.svg", store:"noon", q:"wireless earbuds bluetooth",
+    caption:"للمكالمات والمشي. بص على مقاومة العرق لو هتستخدمها في الجيم." },
+  { id:13, cat:"mobile", name:"حامل موبايل للعربية", img:"holder.svg", store:"noon", q:"car phone holder vent",
+    caption:"بيتثبت على فتحة التكييف من غير لزق. المطاط في الفكوك هو اللي بيمنع الرجرجة." },
+  { id:14, cat:"mobile", name:"سكرين حماية ٩H", img:"glass.svg", store:"noon", q:"tempered glass screen protector",
+    caption:"أرخص من تصليح شاشة. اتأكد من موديل موبايلك بالظبط قبل ما تطلب." },
+  { id:15, cat:"mobile", name:"ستاند موبايل للمكتب", img:"stand.svg", store:"noon", q:"phone stand desk",
+    caption:"بيرفع الموبايل لمستوى العين، وبيوفر رقبتك في المكالمات الطويلة." },
+  { id:16, cat:"mobile", name:"سماعة رأس سلكية", img:"headphones.svg", store:"noon", q:"wired headphones",
+    caption:"لما تكون مش عايز تشحن حاجة. السلك لسه أضمن في الاجتماعات الطويلة." },
 
-  { id:13, cat:"office", name:"نوتبوك A5 غلاف صلب", price:89, was:109, img:"notebook.svg",
-    short:"١٢٠ ورقة سادة، بتفتح مسطحة على المكتب.",
-    specs:["A5 — ١٤×٢١ سم","١٢٠ ورقة ٨٠ جرام","غلاف صلب","شريط مطاطي"] },
-  { id:14, cat:"office", name:"طقم أقلام جل ٣ ألوان", price:69, was:89, img:"pens.svg",
-    short:"حبر سريع الجفاف — مش بيسيح على الورق.",
-    specs:["٣ أقلام: أسود/أزرق/أحمر","سن ٠.٧","حبر جل","قبضة مطاطية"] },
-  { id:15, cat:"office", name:"منظّم مكتب بثلاث خانات", price:239, was:289, img:"organizer.svg",
-    short:"لمّ الأقلام والمشابك والموبايل في حاجة واحدة.",
-    specs:["خشب MDF مطلي","٣ خانات","قاعدة مانعة للانزلاق","٢٥×١٥×١٢ سم"] },
-  { id:16, cat:"office", name:"أجندة ٢٠٢٧ يوم بصفحة", price:159, was:189, img:"planner.svg",
-    short:"صفحة لكل يوم + خطة شهر — تبدأ من يناير ٢٠٢٧.",
-    specs:["A5","٣٦٥ صفحة","فواصل شهرية","غلاف جلد صناعي"] },
-
-  { id:17, cat:"care", name:"كريم يدين مرطب ١٠٠ مل", price:109, was:129, img:"cream.svg",
-    short:"سريع الامتصاص، من غير ريحة تقيلة.",
-    specs:["١٠٠ مل","زبدة شيا وجليسرين","خالي من البارابين","مناسب للاستخدام اليومي"] },
-  { id:18, cat:"care", name:"فرشاة أسنان كهربائية", price:439, was:519, img:"brush.svg",
-    short:"٣ أوضاع تنظيف ومؤقت دقيقتين — بتشحن أسبوع.",
-    specs:["٣ أوضاع","رأسين في العلبة","مؤقت ٢ دقيقة","شحن USB"] },
-
-  { id:19, cat:"tools", name:"طقم مفكات ٤٥ قطعة", price:419, was:499, img:"tools.svg",
-    short:"كل المقاسات اللي تحتاجها في البيت — في علبة واحدة.",
-    specs:["٤٥ قطعة","صلب CRV","رأس مغناطيسي","علبة تتقفل"] },
-  { id:20, cat:"tools", name:"متر قياس ٥ متر", price:109, was:129, img:"tape.svg",
-    short:"قفل أوتوماتيك وشريط واضح — مايخرفش بسرعة.",
-    specs:["٥ متر","شريط ١٩ مم","قفل أوتوماتيك","مشبك حزام"] }
+  { id:17, cat:"office", name:"نوتبوك A5 غلاف صلب", img:"notebook.svg", store:"noon", q:"a5 hardcover notebook",
+    caption:"بيفتح مسطحة على المكتب، وده اللي يخلي الكتابة مريحة. ١٢٠ ورقة كفاية لشهرين." },
+  { id:18, cat:"office", name:"طقم أقلام جل ٣ ألوان", img:"pens.svg", store:"noon", q:"gel pens set",
+    caption:"حبر سريع الجفاف ما بيسيحش على الورق. ٠.٧ هو المقاس اللي ينفع لكل حاجة." },
+  { id:19, cat:"office", name:"منظّم مكتب بثلاث خانات", img:"organizer.svg", store:"noon", q:"desk organizer",
+    caption:"بيلم الأقلام والمشابك في حاجة واحدة، والمكتب بيبقى أهدى للعين." },
+  { id:20, cat:"office", name:"أجندة ٢٠٢٧ يوم بصفحة", img:"planner.svg", store:"noon", q:"2027 daily planner",
+    caption:"صفحة لكل يوم وخطة شهر. الورق ٨٠ جرام عشان القلم ما يبانش من الضهر." },
+  { id:21, cat:"office", name:"لمبة مكتب LED", img:"lamp.svg", store:"noon", q:"led desk lamp",
+    caption:"إضاءة قابلة للتعديل بتريّح العين في الشغل بالليل. خد اللي فيها ٣ درجات لون." },
+  { id:22, cat:"office", name:"حافظة ملفات A4", img:"folder.svg", store:"noon", q:"a4 document folder",
+    caption:"لأوراق الشغل والفواتير. اللي فيها فواصل أحسن من كيس بلاستيك." },
+  { id:23, cat:"office", name:"آلة حاسبة علمية", img:"calc.svg", store:"noon", q:"scientific calculator",
+    caption:"مش للجمع والطرح بس — فيها الدوال اللي بتستخدمها في الدراسة والشغل." },
+  { id:24, cat:"office", name:"لاصقات ملاحظات ملوّنة", img:"notes.svg", store:"noon", q:"sticky notes set",
+    caption:"أرخص طريقة تفتكر حاجة. ٣ مقاسات في علبة واحدة تغطي المكتب كله." }
 ];
 
-const IMGS = {"brush.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNFNkVERjUiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxyZWN0IHg9IjMwMCIgeT0iMjAwIiB3aWR0aD0iNDQiIGhlaWdodD0iMjQwIiByeD0iMjIiIGZpbGw9IiMxMjNCMkUiIG9wYWNpdHk9IjEiIC8+PHJlY3QgeD0iMjk1IiB5PSIxNTAiIHdpZHRoPSI1NCIgaGVpZ2h0PSI3MCIgcng9IjE4IiBmaWxsPSIjMUU1QjQ1IiBvcGFjaXR5PSIxIiAvPjxwYXRoIGQ9Ik0zMDAgMTY1IGg0NCBNMzAwIDE4NSBoNDQgTTMwMCAyMDUgaDQ0IiBmaWxsPSJub25lIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxjaXJjbGUgY3g9IjMyMiIgY3k9IjQ2MCIgcj0iMjYiIGZpbGw9IiNDOTdCMkIiIG9wYWNpdHk9IjEiIC8+PC9zdmc+", "cable.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNGNUVCREQiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxwYXRoIGQ9Ik0yMjAgNDMwIHEwIC0xMzAgMTAwIC0xMzAgcTEwMCAwIDEwMCAtMTMwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxMjNCMkUiIHN0cm9rZS13aWR0aD0iMjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48cmVjdCB4PSIxOTAiIHk9IjQyMCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQ0IiByeD0iMTQiIGZpbGw9IiMxRTVCNDUiIG9wYWNpdHk9IjEiIC8+PHJlY3QgeD0iMzg2IiB5PSIyNTAiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0NCIgcng9IjE0IiBmaWxsPSIjMUU1QjQ1IiBvcGFjaXR5PSIxIiAvPjwvc3ZnPg==", "charger.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNGN0U4RTQiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxyZWN0IHg9IjI0MCIgeT0iMjIwIiB3aWR0aD0iMTYwIiBoZWlnaHQ9IjE2MCIgcng9IjM0IiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiAvPjxyZWN0IHg9IjI4MCIgeT0iMTgwIiB3aWR0aD0iMjYiIGhlaWdodD0iNTAiIHJ4PSI4IiBmaWxsPSIjMUU1QjQ1IiBvcGFjaXR5PSIxIiAvPjxyZWN0IHg9IjMzNCIgeT0iMTgwIiB3aWR0aD0iMjYiIGhlaWdodD0iNTAiIHJ4PSI4IiBmaWxsPSIjMUU1QjQ1IiBvcGFjaXR5PSIxIiAvPjxyZWN0IHg9IjI5NSIgeT0iMzAwIiB3aWR0aD0iNTAiIGhlaWdodD0iNTAiIHJ4PSIxNCIgZmlsbD0iI0ZGRkZGRiIgb3BhY2l0eT0iMC44NSIgLz48cGF0aCBkPSJNMzIwIDM4MCB2NjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzEyM0IyRSIgc3Ryb2tlLXdpZHRoPSIyMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjwvc3ZnPg==", "cream.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNGN0U4RTQiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxwYXRoIGQ9Ik0yNzAgMjMwIGgxMDAgbDE0IDI2MCBhMzAgMzAgMCAwIDEgLTMwIDMyIGgtNjggYTMwIDMwIDAgMCAxIC0zMCAtMzIgeiIgZmlsbD0iIzEyM0IyRSIgc3Ryb2tlPSIjMTIzQjJFIiBzdHJva2Utd2lkdGg9IjE4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PHJlY3QgeD0iMjg4IiB5PSIxODAiIHdpZHRoPSI2NCIgaGVpZ2h0PSI1MiIgcng9IjEwIiBmaWxsPSIjMUU1QjQ1IiBvcGFjaXR5PSIxIiAvPjxyZWN0IHg9IjI4MCIgeT0iMzMwIiB3aWR0aD0iODAiIGhlaWdodD0iNTAiIHJ4PSIxMCIgZmlsbD0iI0ZGRkZGRiIgb3BhY2l0eT0iMC44NSIgLz48L3N2Zz4=", "earbuds.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNFNkVERjUiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxyZWN0IHg9IjIxMCIgeT0iMzAwIiB3aWR0aD0iMjIwIiBoZWlnaHQ9IjE3MCIgcng9IjQwIiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiAvPjxjaXJjbGUgY3g9IjI3NSIgY3k9IjI1NSIgcj0iNDIiIGZpbGw9IiMxRTVCNDUiIG9wYWNpdHk9IjEiIC8+PGxpbmUgeDE9IjI3NSIgeTE9IjI5MCIgeDI9IjI3NSIgeTI9IjMxMCIgc3Ryb2tlPSIjMUU1QjQ1IiBzdHJva2Utd2lkdGg9IjE4IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSIzNjUiIGN5PSIyNTUiIHI9IjQyIiBmaWxsPSIjMUU1QjQ1IiBvcGFjaXR5PSIxIiAvPjxsaW5lIHgxPSIzNjUiIHkxPSIyOTAiIHgyPSIzNjUiIHkyPSIzMTAiIHN0cm9rZT0iIzFFNUI0NSIgc3Ryb2tlLXdpZHRoPSIxOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMzk1IiByPSIxNiIgZmlsbD0iI0ZGRkZGRiIgb3BhY2l0eT0iMC43IiAvPjwvc3ZnPg==", "glass.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNFOEYwRUEiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxyZWN0IHg9IjI1MCIgeT0iMTcwIiB3aWR0aD0iMTQwIiBoZWlnaHQ9IjMwMCIgcng9IjI2IiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiAvPjxyZWN0IHg9IjI2OCIgeT0iMTg4IiB3aWR0aD0iMTA0IiBoZWlnaHQ9IjI2NCIgcng9IjE2IiBmaWxsPSIjRkZGRkZGIiBvcGFjaXR5PSIwLjkiIC8+PHJlY3QgeD0iMzAwIiB5PSIyMDUiIHdpZHRoPSI0MCIgaGVpZ2h0PSIxMCIgcng9IjUiIGZpbGw9IiMxMjNCMkUiIG9wYWNpdHk9IjEiIC8+PHBhdGggZD0iTTI0MCA1MDAgbDYwIC02MCBoNjAgbDYwIDYwIiBmaWxsPSJub25lIiBzdHJva2U9IiNDOTdCMkIiIHN0cm9rZS13aWR0aD0iMTQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48L3N2Zz4=", "holder.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNFRkVBRjYiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxyZWN0IHg9IjI0MCIgeT0iMTkwIiB3aWR0aD0iMTYwIiBoZWlnaHQ9IjI1MCIgcng9IjI2IiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiAvPjxyZWN0IHg9IjI1OCIgeT0iMjA4IiB3aWR0aD0iMTI0IiBoZWlnaHQ9IjE4MCIgcng9IjE0IiBmaWxsPSIjRkZGRkZGIiBvcGFjaXR5PSIwLjM1IiAvPjxwYXRoIGQ9Ik0yNDAgMjUwIHEtNDAgMCAtNDAgNDAgTTQwMCAyNTAgcTQwIDAgNDAgNDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFFNUI0NSIgc3Ryb2tlLXdpZHRoPSIxOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxwYXRoIGQ9Ik0zMjAgNDQwIHY1MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTIzQjJFIiBzdHJva2Utd2lkdGg9IjIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PHJlY3QgeD0iMjgwIiB5PSI0OTAiIHdpZHRoPSI4MCIgaGVpZ2h0PSIzMCIgcng9IjEyIiBmaWxsPSIjQzk3QjJCIiBvcGFjaXR5PSIxIiAvPjwvc3ZnPg==", "jars.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNFNkVERjUiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxjaXJjbGUgY3g9IjMwMCIgY3k9IjMzMCIgcj0iMTUwIiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiAvPjxjaXJjbGUgY3g9IjMwMCIgY3k9IjMzMCIgcj0iMTIwIiBmaWxsPSIjRkZGRkZGIiBvcGFjaXR5PSIwLjE4IiAvPjxyZWN0IHg9IjQ0MCIgeT0iMzEyIiB3aWR0aD0iMTUwIiBoZWlnaHQ9IjM4IiByeD0iMTkiIGZpbGw9IiMxRTVCNDUiIG9wYWNpdHk9IjEiIC8+PHBhdGggZD0iTTI1MCAyNTAgcTYwIC00MCAxMjAgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjE0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIG9wYWNpdHk9IjAuNSIvPjxyZWN0IHg9IjE4MCIgeT0iMzAwIiB3aWR0aD0iOTAiIGhlaWdodD0iMTkwIiByeD0iMjIiIGZpbGw9IiNGRkZGRkYiIG9wYWNpdHk9IjAuOSIgc3Ryb2tlPSIjMTIzQjJFIiBzdHJva2Utd2lkdGg9IjE0Ii8+PHJlY3QgeD0iMjkwIiB5PSIyNTAiIHdpZHRoPSIxMDAiIGhlaWdodD0iMjQwIiByeD0iMjIiIGZpbGw9IiNGRkZGRkYiIG9wYWNpdHk9IjAuOSIgc3Ryb2tlPSIjMTIzQjJFIiBzdHJva2Utd2lkdGg9IjE0Ii8+PHJlY3QgeD0iNDEwIiB5PSIzMjAiIHdpZHRoPSI4MCIgaGVpZ2h0PSIxNzAiIHJ4PSIyMCIgZmlsbD0iI0ZGRkZGRiIgb3BhY2l0eT0iMC45IiBzdHJva2U9IiMxMjNCMkUiIHN0cm9rZS13aWR0aD0iMTQiLz48cmVjdCB4PSIxODAiIHk9IjMwMCIgd2lkdGg9IjkwIiBoZWlnaHQ9IjM0IiByeD0iMTAiIGZpbGw9IiMxMjNCMkUiIG9wYWNpdHk9IjEiIC8+PHJlY3QgeD0iMjkwIiB5PSIyNTAiIHdpZHRoPSIxMDAiIGhlaWdodD0iMzQiIHJ4PSIxMCIgZmlsbD0iIzEyM0IyRSIgb3BhY2l0eT0iMSIgLz48cmVjdCB4PSI0MTAiIHk9IjMyMCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjMwIiByeD0iMTAiIGZpbGw9IiMxMjNCMkUiIG9wYWNpdHk9IjEiIC8+PC9zdmc+", "kettle.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNFOEYwRUEiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxwYXRoIGQ9Ik0yMTUgMzAwIGgxNTAgYTMwIDMwIDAgMCAxIDMwIDMwIHY5MCBhNjAgNjAgMCAwIDEgLTYwIDYwIGgtOTAgYTYwIDYwIDAgMCAxIC02MCAtNjAgdi05MCBhMzAgMzAgMCAwIDEgMzAgLTMwIHoiIGZpbGw9IiMxMjNCMkUiIHN0cm9rZT0iIzEyM0IyRSIgc3Ryb2tlLXdpZHRoPSIxOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxwYXRoIGQ9Ik0zOTUgMzMwIGw1NSAtNDUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzEyM0IyRSIgc3Ryb2tlLXdpZHRoPSIyMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxwYXRoIGQ9Ik0yMDUgMzUwIHEtNTUgMjAgLTUwIDgwIHE1IDQ1IDQ1IDUwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxMjNCMkUiIHN0cm9rZS13aWR0aD0iMjAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48cmVjdCB4PSIzMDAiIHk9IjI1NSIgd2lkdGg9IjkwIiBoZWlnaHQ9IjI2IiByeD0iMTIiIGZpbGw9IiMxRTVCNDUiIG9wYWNpdHk9IjEiIC8+PGNpcmNsZSBjeD0iNDMwIiBjeT0iNDcwIiByPSIxNiIgZmlsbD0iI0M5N0IyQiIgb3BhY2l0eT0iMSIgLz48L3N2Zz4=", "knives.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNFRkVBRjYiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxyZWN0IHg9IjE5MCIgeT0iMzgwIiB3aWR0aD0iMTgwIiBoZWlnaHQ9IjExMCIgcng9IjE2IiBmaWxsPSIjMUU1QjQ1IiBvcGFjaXR5PSIxIiAvPjxwYXRoIGQ9Ik0yNTAgMzgwIGwtMTggLTE1MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTIzQjJFIiBzdHJva2Utd2lkdGg9IjIwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PHBhdGggZD0iTTMyMCAzODAgbDEwIC0xNzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzEyM0IyRSIgc3Ryb2tlLXdpZHRoPSIyNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxyZWN0IHg9IjM2MCIgeT0iMzMwIiB3aWR0aD0iMjYiIGhlaWdodD0iMTYwIiByeD0iMTIiIGZpbGw9IiMxMjNCMkUiIG9wYWNpdHk9IjEiIC8+PC9zdmc+", "logo.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxOCIgZmlsbD0iIzEyM0IyRSIvPjxwYXRoIGQ9Ik0xOCAzMGgyOGwtNCAyMEgyMnoiIGZpbGw9IiNDOTdCMkIiLz48cGF0aCBkPSJNMjQgMzBhOCA4IDAgMCAxIDE2IDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0Y1RUJERCIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4=", "mop.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNFOEYwRUEiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxsaW5lIHgxPSIzMjAiIHkxPSIxODAiIHgyPSIzMjAiIHkyPSI0MDAiIHN0cm9rZT0iIzEyM0IyRSIgc3Ryb2tlLXdpZHRoPSIyMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTIzMCA0NzAgbDYwIC03MCBoNjAgbDYwIDcwIHoiIGZpbGw9IiMxRTVCNDUiIHN0cm9rZT0iIzEyM0IyRSIgc3Ryb2tlLXdpZHRoPSIxOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxwYXRoIGQ9Ik0yMTUgNDkwIGgyMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzEyM0IyRSIgc3Ryb2tlLXdpZHRoPSIxOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjE2MCIgcj0iMjYiIGZpbGw9IiNDOTdCMkIiIG9wYWNpdHk9IjEiIC8+PC9zdmc+", "notebook.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNGNUVCREQiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxyZWN0IHg9IjIyMCIgeT0iMTkwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjI3MCIgcng9IjE4IiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiAvPjxyZWN0IHg9IjI1MCIgeT0iMTkwIiB3aWR0aD0iMTQiIGhlaWdodD0iMjcwIiByeD0iNyIgZmlsbD0iI0ZGRkZGRiIgb3BhY2l0eT0iMC41IiAvPjxyZWN0IHg9IjMwMCIgeT0iMjQwIiB3aWR0aD0iOTAiIGhlaWdodD0iMTIiIHJ4PSI2IiBmaWxsPSIjRkZGRkZGIiBvcGFjaXR5PSIwLjgiIC8+PHJlY3QgeD0iMzAwIiB5PSIyODUiIHdpZHRoPSI5MCIgaGVpZ2h0PSIxMiIgcng9IjYiIGZpbGw9IiNGRkZGRkYiIG9wYWNpdHk9IjAuNiIgLz48cmVjdCB4PSIzMDAiIHk9IjMzMCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjEyIiByeD0iNiIgZmlsbD0iI0ZGRkZGRiIgb3BhY2l0eT0iMC40IiAvPjxyZWN0IHg9IjM2MCIgeT0iMTUwIiB3aWR0aD0iMTYiIGhlaWdodD0iMzQwIiByeD0iOCIgZmlsbD0iI0M5N0IyQiIgb3BhY2l0eT0iMSIgLz48L3N2Zz4=", "organizer.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNFRkVBRjYiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxyZWN0IHg9IjE4MCIgeT0iMzAwIiB3aWR0aD0iMjgwIiBoZWlnaHQ9IjE1MCIgcng9IjE4IiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiAvPjxyZWN0IHg9IjIwMCIgeT0iMzIwIiB3aWR0aD0iNzAiIGhlaWdodD0iNjAiIHJ4PSIxMCIgZmlsbD0iI0ZGRkZGRiIgb3BhY2l0eT0iMC4zIiAvPjxyZWN0IHg9IjI4NSIgeT0iMzIwIiB3aWR0aD0iNzAiIGhlaWdodD0iNjAiIHJ4PSIxMCIgZmlsbD0iI0ZGRkZGRiIgb3BhY2l0eT0iMC4zIiAvPjxyZWN0IHg9IjM3MCIgeT0iMzIwIiB3aWR0aD0iNzAiIGhlaWdodD0iNjAiIHJ4PSIxMCIgZmlsbD0iI0ZGRkZGRiIgb3BhY2l0eT0iMC4zIiAvPjxyZWN0IHg9IjI0MCIgeT0iMjQwIiB3aWR0aD0iNDAiIGhlaWdodD0iNjAiIHJ4PSI4IiBmaWxsPSIjMUU1QjQ1IiBvcGFjaXR5PSIxIiAvPjxyZWN0IHg9IjMzMCIgeT0iMjIwIiB3aWR0aD0iNDAiIGhlaWdodD0iODAiIHJ4PSI4IiBmaWxsPSIjQzk3QjJCIiBvcGFjaXR5PSIxIiAvPjwvc3ZnPg==", "pan.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNGNUVCREQiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxjaXJjbGUgY3g9IjMwMCIgY3k9IjMzMCIgcj0iMTUwIiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiAvPjxjaXJjbGUgY3g9IjMwMCIgY3k9IjMzMCIgcj0iMTIwIiBmaWxsPSIjRkZGRkZGIiBvcGFjaXR5PSIwLjE4IiAvPjxyZWN0IHg9IjQ0MCIgeT0iMzEyIiB3aWR0aD0iMTUwIiBoZWlnaHQ9IjM4IiByeD0iMTkiIGZpbGw9IiMxRTVCNDUiIG9wYWNpdHk9IjEiIC8+PHBhdGggZD0iTTI1MCAyNTAgcTYwIC00MCAxMjAgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjE0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIG9wYWNpdHk9IjAuNSIvPjwvc3ZnPg==", "pens.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNGN0U4RTQiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxyZWN0IHg9IjIyMCIgeT0iMTkwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjI3MCIgcng9IjE4IiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiAvPjxyZWN0IHg9IjI1MCIgeT0iMTkwIiB3aWR0aD0iMTQiIGhlaWdodD0iMjcwIiByeD0iNyIgZmlsbD0iI0ZGRkZGRiIgb3BhY2l0eT0iMC41IiAvPjxyZWN0IHg9IjMwMCIgeT0iMjQwIiB3aWR0aD0iOTAiIGhlaWdodD0iMTIiIHJ4PSI2IiBmaWxsPSIjRkZGRkZGIiBvcGFjaXR5PSIwLjgiIC8+PHJlY3QgeD0iMzAwIiB5PSIyODUiIHdpZHRoPSI5MCIgaGVpZ2h0PSIxMiIgcng9IjYiIGZpbGw9IiNGRkZGRkYiIG9wYWNpdHk9IjAuNiIgLz48cmVjdCB4PSIzMDAiIHk9IjMzMCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjEyIiByeD0iNiIgZmlsbD0iI0ZGRkZGRiIgb3BhY2l0eT0iMC40IiAvPjxyZWN0IHg9IjM2MCIgeT0iMTUwIiB3aWR0aD0iMTYiIGhlaWdodD0iMzQwIiByeD0iOCIgZmlsbD0iI0M5N0IyQiIgb3BhY2l0eT0iMSIgLz48cmVjdCB4PSIyMzAiIHk9IjI0MCIgd2lkdGg9IjM0IiBoZWlnaHQ9IjIyMCIgcng9IjE3IiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiB0cmFuc2Zvcm09InJvdGF0ZSgxMiAyNDcuMCAzNTAuMCkiIC8+PHJlY3QgeD0iMzAwIiB5PSIyMjAiIHdpZHRoPSIzNCIgaGVpZ2h0PSIyNDAiIHJ4PSIxNyIgZmlsbD0iIzFFNUI0NSIgb3BhY2l0eT0iMSIgdHJhbnNmb3JtPSJyb3RhdGUoNiAzMTcuMCAzNDAuMCkiIC8+PHJlY3QgeD0iMzcwIiB5PSIyNDAiIHdpZHRoPSIzNCIgaGVpZ2h0PSIyMjAiIHJ4PSIxNyIgZmlsbD0iI0M5N0IyQiIgb3BhY2l0eT0iMSIgdHJhbnNmb3JtPSJyb3RhdGUoLTggMzg3LjAgMzUwLjApIiAvPjwvc3ZnPg==", "planner.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNFOEYwRUEiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxyZWN0IHg9IjIxMCIgeT0iMjAwIiB3aWR0aD0iMjIwIiBoZWlnaHQ9IjI2MCIgcng9IjE2IiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiAvPjxyZWN0IHg9IjI0MCIgeT0iMjMwIiB3aWR0aD0iMTYwIiBoZWlnaHQ9IjE5MCIgcng9IjgiIGZpbGw9IiNGRkZGRkYiIG9wYWNpdHk9IjAuOSIgLz48cmVjdCB4PSIyNTIiIHk9IjI0NCIgd2lkdGg9IjM4IiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iIzFFNUI0NSIgb3BhY2l0eT0iMC41NSIgLz48cmVjdCB4PSIzMDQiIHk9IjI0NCIgd2lkdGg9IjM4IiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iIzFFNUI0NSIgb3BhY2l0eT0iMC41NSIgLz48cmVjdCB4PSIzNTYiIHk9IjI0NCIgd2lkdGg9IjM4IiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iIzFFNUI0NSIgb3BhY2l0eT0iMC41NSIgLz48cmVjdCB4PSIyNTIiIHk9IjI4OCIgd2lkdGg9IjM4IiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iIzFFNUI0NSIgb3BhY2l0eT0iMC41NSIgLz48cmVjdCB4PSIzMDQiIHk9IjI4OCIgd2lkdGg9IjM4IiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iIzFFNUI0NSIgb3BhY2l0eT0iMC41NSIgLz48cmVjdCB4PSIzNTYiIHk9IjI4OCIgd2lkdGg9IjM4IiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iIzFFNUI0NSIgb3BhY2l0eT0iMC41NSIgLz48cmVjdCB4PSIyNTIiIHk9IjMzMiIgd2lkdGg9IjM4IiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iIzFFNUI0NSIgb3BhY2l0eT0iMC41NSIgLz48cmVjdCB4PSIzMDQiIHk9IjMzMiIgd2lkdGg9IjM4IiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iIzFFNUI0NSIgb3BhY2l0eT0iMC41NSIgLz48cmVjdCB4PSIzNTYiIHk9IjMzMiIgd2lkdGg9IjM4IiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iIzFFNUI0NSIgb3BhY2l0eT0iMC41NSIgLz48cmVjdCB4PSIyNTIiIHk9IjM3NiIgd2lkdGg9IjM4IiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iIzFFNUI0NSIgb3BhY2l0eT0iMC41NSIgLz48cmVjdCB4PSIzMDQiIHk9IjM3NiIgd2lkdGg9IjM4IiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iIzFFNUI0NSIgb3BhY2l0eT0iMC41NSIgLz48cmVjdCB4PSIzNTYiIHk9IjM3NiIgd2lkdGg9IjM4IiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iIzFFNUI0NSIgb3BhY2l0eT0iMC41NSIgLz48Y2lyY2xlIGN4PSIyMzAiIGN5PSIyMTUiIHI9IjEwIiBmaWxsPSIjQzk3QjJCIiBvcGFjaXR5PSIxIiAvPjxjaXJjbGUgY3g9IjIzMCIgY3k9IjI3NSIgcj0iMTAiIGZpbGw9IiNDOTdCMkIiIG9wYWNpdHk9IjEiIC8+PGNpcmNsZSBjeD0iMjMwIiBjeT0iMzM1IiByPSIxMCIgZmlsbD0iI0M5N0IyQiIgb3BhY2l0eT0iMSIgLz48Y2lyY2xlIGN4PSIyMzAiIGN5PSIzOTUiIHI9IjEwIiBmaWxsPSIjQzk3QjJCIiBvcGFjaXR5PSIxIiAvPjwvc3ZnPg==", "powerbank.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNFNkVERjUiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxyZWN0IHg9IjIzMCIgeT0iMTgwIiB3aWR0aD0iMTgwIiBoZWlnaHQ9IjI4MCIgcng9IjM0IiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiAvPjxyZWN0IHg9IjI2OCIgeT0iMjQwIiB3aWR0aD0iMTA0IiBoZWlnaHQ9IjYwIiByeD0iMTQiIGZpbGw9IiNGRkZGRkYiIG9wYWNpdHk9IjAuODUiIC8+PHJlY3QgeD0iMjU4IiB5PSIzMzAiIHdpZHRoPSI0MCIgaGVpZ2h0PSIxNCIgcng9IjciIGZpbGw9IiNDOTdCMkIiIG9wYWNpdHk9IjEiIC8+PHJlY3QgeD0iMjU4IiB5PSIzNjAiIHdpZHRoPSI0MCIgaGVpZ2h0PSIxNCIgcng9IjciIGZpbGw9IiNDOTdCMkIiIG9wYWNpdHk9IjEiIC8+PHJlY3QgeD0iMjU4IiB5PSIzOTAiIHdpZHRoPSI0MCIgaGVpZ2h0PSIxNCIgcng9IjciIGZpbGw9IiNDOTdCMkIiIG9wYWNpdHk9IjEiIC8+PHJlY3QgeD0iMzQwIiB5PSIzMjUiIHdpZHRoPSI0MCIgaGVpZ2h0PSI4MCIgcng9IjEwIiBmaWxsPSIjRkZGRkZGIiBvcGFjaXR5PSIwLjQiIC8+PC9zdmc+", "rack.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNGN0U4RTQiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxyZWN0IHg9IjE2MCIgeT0iMzMwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjE1MCIgcng9IjE4IiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiAvPjxwYXRoIGQ9Ik0xOTAgMzMwIHYtNzAgTTI1MCAzMzAgdi05MCBNMzEwIDMzMCB2LTkwIE0zNzAgMzMwIHYtNzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzEyM0IyRSIgc3Ryb2tlLXdpZHRoPSIxMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxwYXRoIGQ9Ik0yMDAgMzAwIGE0MCA0MCAwIDAgMSA4MCAwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxRTVCNDUiIHN0cm9rZS13aWR0aD0iMTQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48cGF0aCBkPSJNMjkwIDI4MCBhNTAgNTAgMCAwIDEgMTAwIDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFFNUI0NSIgc3Ryb2tlLXdpZHRoPSIxNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxyZWN0IHg9IjE4MCIgeT0iNDcwIiB3aWR0aD0iMjgwIiBoZWlnaHQ9IjE2IiByeD0iOCIgZmlsbD0iI0M5N0IyQiIgb3BhY2l0eT0iMSIgLz48L3N2Zz4=", "tape.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNFRkVBRjYiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjMzMCIgcj0iMTQwIiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiAvPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjMzMCIgcj0iODAiIGZpbGw9IiNGRkZGRkYiIG9wYWNpdHk9IjAuODUiIC8+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMzMwIiByPSIyNiIgZmlsbD0iI0M5N0IyQiIgb3BhY2l0eT0iMSIgLz48cmVjdCB4PSI0MzAiIHk9IjQwMCIgd2lkdGg9IjEyMCIgaGVpZ2h0PSIyNiIgcng9IjEyIiBmaWxsPSIjQzk3QjJCIiBvcGFjaXR5PSIxIiAvPjxwYXRoIGQ9Ik00NjAgNDAwIHYtMzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0M5N0IyQiIgc3Ryb2tlLXdpZHRoPSIxMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjwvc3ZnPg==", "tools.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNGNUVCREQiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxyZWN0IHg9IjE4MCIgeT0iMjcwIiB3aWR0aD0iMjgwIiBoZWlnaHQ9IjE5MCIgcng9IjIwIiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiAvPjxyZWN0IHg9IjIwMCIgeT0iMjkwIiB3aWR0aD0iMjQwIiBoZWlnaHQ9IjkwIiByeD0iMTIiIGZpbGw9IiNGRkZGRkYiIG9wYWNpdHk9IjAuMjUiIC8+PHJlY3QgeD0iMjE1IiB5PSIzMDAiIHdpZHRoPSIzMCIgaGVpZ2h0PSI3MCIgcng9IjEwIiBmaWxsPSIjMUU1QjQ1IiBvcGFjaXR5PSIxIiAvPjxyZWN0IHg9IjI3NSIgeT0iMzAwIiB3aWR0aD0iMzAiIGhlaWdodD0iNzAiIHJ4PSIxMCIgZmlsbD0iI0M5N0IyQiIgb3BhY2l0eT0iMSIgLz48cmVjdCB4PSIzMzUiIHk9IjMwMCIgd2lkdGg9IjMwIiBoZWlnaHQ9IjcwIiByeD0iMTAiIGZpbGw9IiMxRTVCNDUiIG9wYWNpdHk9IjEiIC8+PHJlY3QgeD0iMzk1IiB5PSIzMDAiIHdpZHRoPSIzMCIgaGVpZ2h0PSI3MCIgcng9IjEwIiBmaWxsPSIjQzk3QjJCIiBvcGFjaXR5PSIxIiAvPjxwYXRoIGQ9Ik0yMDAgNDMwIGgyNDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIxMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBvcGFjaXR5PSIwLjQiLz48L3N2Zz4="};
+// منتجاتنا — منتجات أحمد نفسه، الهامش كامل، ومفيش سعر علني (زي قاعدته)
+const OURS = [
+  { name:"شيتات إكسل جاهزة للمحلات والشركات", img:"folder.svg",
+    desc:"فواتير ومخزون، عملاء، تقارير شهرية — جاهزة للشغل من أول يوم.",
+    cta:"اسأل على صفحة شيتك جاهز", link:"https://www.facebook.com/profile.php?id=61597178543558" },
+  { name:"برنامج الفواتير والمخزون (نسخة محلك)", img:"calc.svg",
+    desc:"نسخة باسم محلك، بتشتغل على جهازك من غير إنترنت، ومتابعة بعد البيع.",
+    cta:"كلّمنا على الصفحة", link:"https://www.facebook.com/profile.php?id=61597178543558" },
+  { name:"أدوات عربي مجانية على الويب", img:"notes.svg",
+    desc:"فواتير ومخزون، عملاء، مولّد QR، أدوات PDF — كلها مجانية وبتشتغل من المتصفح.",
+    cta:"افتح الأدوات", link:"https://sheetak-tools.github.io/arabic-tools/" },
+  { name:"روايات أحمد بدوي", img:"stand.svg",
+    desc:"«دائرة العتمة»، «الغرفة ٤١٢» وغيرها — PDF و EPUB، وبعضها بالصوت.",
+    cta:"شوف المتجر", link:"https://ahmedwert.gumroad.com" }
+];
+
+const IMGS = {"airfryer.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNFOEYwRUEiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxyZWN0IHg9IjIxMCIgeT0iMjQwIiB3aWR0aD0iMjIwIiBoZWlnaHQ9IjIzMCIgcng9IjM0IiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiAvPjxyZWN0IHg9IjI0MCIgeT0iMjcwIiB3aWR0aD0iMTYwIiBoZWlnaHQ9IjkwIiByeD0iMTYiIGZpbGw9IiNGRkZGRkYiIG9wYWNpdHk9IjAuODUiIC8+PGNpcmNsZSBjeD0iMzIwIiBjeT0iNDEwIiByPSIyNiIgZmlsbD0iI0M5N0IyQiIgb3BhY2l0eT0iMSIgLz48cmVjdCB4PSIyNTAiIHk9IjQ3MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSIxOCIgcng9IjkiIGZpbGw9IiMxRTVCNDUiIG9wYWNpdHk9IjEiIC8+PC9zdmc+", "blender.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNFNkVERjUiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxyZWN0IHg9IjI4MCIgeT0iMTgwIiB3aWR0aD0iODAiIGhlaWdodD0iOTAiIHJ4PSIxOCIgZmlsbD0iIzFFNUI0NSIgb3BhY2l0eT0iMSIgLz48cGF0aCBkPSJNMjcwIDI3MCBoMTAwIGwtMTggMTkwIGE0MCA0MCAwIDAgMSAtNjQgMCB6IiBmaWxsPSIjMTIzQjJFIiBzdHJva2U9IiMxMjNCMkUiIHN0cm9rZS13aWR0aD0iMTgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48cmVjdCB4PSIzMDAiIHk9IjMzMCIgd2lkdGg9IjQwIiBoZWlnaHQ9IjYwIiByeD0iMTAiIGZpbGw9IiNGRkZGRkYiIG9wYWNpdHk9IjAuNSIgLz48cmVjdCB4PSIyNjAiIHk9IjQ2MCIgd2lkdGg9IjEyMCIgaGVpZ2h0PSIyNiIgcng9IjEzIiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiAvPjwvc3ZnPg==", "brush.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNFNkVERjUiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxyZWN0IHg9IjMwMCIgeT0iMjAwIiB3aWR0aD0iNDQiIGhlaWdodD0iMjQwIiByeD0iMjIiIGZpbGw9IiMxMjNCMkUiIG9wYWNpdHk9IjEiIC8+PHJlY3QgeD0iMjk1IiB5PSIxNTAiIHdpZHRoPSI1NCIgaGVpZ2h0PSI3MCIgcng9IjE4IiBmaWxsPSIjMUU1QjQ1IiBvcGFjaXR5PSIxIiAvPjxwYXRoIGQ9Ik0zMDAgMTY1IGg0NCBNMzAwIDE4NSBoNDQgTTMwMCAyMDUgaDQ0IiBmaWxsPSJub25lIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxjaXJjbGUgY3g9IjMyMiIgY3k9IjQ2MCIgcj0iMjYiIGZpbGw9IiNDOTdCMkIiIG9wYWNpdHk9IjEiIC8+PC9zdmc+", "cable.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNGNUVCREQiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxwYXRoIGQ9Ik0yMjAgNDMwIHEwIC0xMzAgMTAwIC0xMzAgcTEwMCAwIDEwMCAtMTMwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxMjNCMkUiIHN0cm9rZS13aWR0aD0iMjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48cmVjdCB4PSIxOTAiIHk9IjQyMCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQ0IiByeD0iMTQiIGZpbGw9IiMxRTVCNDUiIG9wYWNpdHk9IjEiIC8+PHJlY3QgeD0iMzg2IiB5PSIyNTAiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0NCIgcng9IjE0IiBmaWxsPSIjMUU1QjQ1IiBvcGFjaXR5PSIxIiAvPjwvc3ZnPg==", "calc.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNFRkVBRjYiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxyZWN0IHg9IjIzMCIgeT0iMTkwIiB3aWR0aD0iMTgwIiBoZWlnaHQ9IjI2MCIgcng9IjE4IiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiAvPjxyZWN0IHg9IjI1MiIgeT0iMjEyIiB3aWR0aD0iMTM2IiBoZWlnaHQ9IjYwIiByeD0iMTAiIGZpbGw9IiNGRkZGRkYiIG9wYWNpdHk9IjAuOSIgLz48cmVjdCB4PSIyNTIiIHk9IjI5MiIgd2lkdGg9IjM0IiBoZWlnaHQ9IjM2IiByeD0iOCIgZmlsbD0iI0ZGRkZGRiIgb3BhY2l0eT0iMC40NSIgLz48cmVjdCB4PSIyOTgiIHk9IjI5MiIgd2lkdGg9IjM0IiBoZWlnaHQ9IjM2IiByeD0iOCIgZmlsbD0iI0ZGRkZGRiIgb3BhY2l0eT0iMC40NSIgLz48cmVjdCB4PSIzNDQiIHk9IjI5MiIgd2lkdGg9IjM0IiBoZWlnaHQ9IjM2IiByeD0iOCIgZmlsbD0iI0ZGRkZGRiIgb3BhY2l0eT0iMC40NSIgLz48cmVjdCB4PSIyNTIiIHk9IjM0MiIgd2lkdGg9IjM0IiBoZWlnaHQ9IjM2IiByeD0iOCIgZmlsbD0iI0ZGRkZGRiIgb3BhY2l0eT0iMC40NSIgLz48cmVjdCB4PSIyOTgiIHk9IjM0MiIgd2lkdGg9IjM0IiBoZWlnaHQ9IjM2IiByeD0iOCIgZmlsbD0iI0ZGRkZGRiIgb3BhY2l0eT0iMC40NSIgLz48cmVjdCB4PSIzNDQiIHk9IjM0MiIgd2lkdGg9IjM0IiBoZWlnaHQ9IjM2IiByeD0iOCIgZmlsbD0iI0ZGRkZGRiIgb3BhY2l0eT0iMC40NSIgLz48cmVjdCB4PSIyNTIiIHk9IjM5MiIgd2lkdGg9IjM0IiBoZWlnaHQ9IjM2IiByeD0iOCIgZmlsbD0iI0ZGRkZGRiIgb3BhY2l0eT0iMC40NSIgLz48cmVjdCB4PSIyOTgiIHk9IjM5MiIgd2lkdGg9IjM0IiBoZWlnaHQ9IjM2IiByeD0iOCIgZmlsbD0iI0ZGRkZGRiIgb3BhY2l0eT0iMC40NSIgLz48cmVjdCB4PSIzNDQiIHk9IjM5MiIgd2lkdGg9IjM0IiBoZWlnaHQ9IjM2IiByeD0iOCIgZmlsbD0iI0ZGRkZGRiIgb3BhY2l0eT0iMC40NSIgLz48L3N2Zz4=", "charger.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNGN0U4RTQiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxyZWN0IHg9IjI0MCIgeT0iMjIwIiB3aWR0aD0iMTYwIiBoZWlnaHQ9IjE2MCIgcng9IjM0IiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiAvPjxyZWN0IHg9IjI4MCIgeT0iMTgwIiB3aWR0aD0iMjYiIGhlaWdodD0iNTAiIHJ4PSI4IiBmaWxsPSIjMUU1QjQ1IiBvcGFjaXR5PSIxIiAvPjxyZWN0IHg9IjMzNCIgeT0iMTgwIiB3aWR0aD0iMjYiIGhlaWdodD0iNTAiIHJ4PSI4IiBmaWxsPSIjMUU1QjQ1IiBvcGFjaXR5PSIxIiAvPjxyZWN0IHg9IjI5NSIgeT0iMzAwIiB3aWR0aD0iNTAiIGhlaWdodD0iNTAiIHJ4PSIxNCIgZmlsbD0iI0ZGRkZGRiIgb3BhY2l0eT0iMC44NSIgLz48cGF0aCBkPSJNMzIwIDM4MCB2NjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzEyM0IyRSIgc3Ryb2tlLXdpZHRoPSIyMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjwvc3ZnPg==", "cream.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNGN0U4RTQiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxwYXRoIGQ9Ik0yNzAgMjMwIGgxMDAgbDE0IDI2MCBhMzAgMzAgMCAwIDEgLTMwIDMyIGgtNjggYTMwIDMwIDAgMCAxIC0zMCAtMzIgeiIgZmlsbD0iIzEyM0IyRSIgc3Ryb2tlPSIjMTIzQjJFIiBzdHJva2Utd2lkdGg9IjE4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PHJlY3QgeD0iMjg4IiB5PSIxODAiIHdpZHRoPSI2NCIgaGVpZ2h0PSI1MiIgcng9IjEwIiBmaWxsPSIjMUU1QjQ1IiBvcGFjaXR5PSIxIiAvPjxyZWN0IHg9IjI4MCIgeT0iMzMwIiB3aWR0aD0iODAiIGhlaWdodD0iNTAiIHJ4PSIxMCIgZmlsbD0iI0ZGRkZGRiIgb3BhY2l0eT0iMC44NSIgLz48L3N2Zz4=", "earbuds.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNFNkVERjUiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxyZWN0IHg9IjIxMCIgeT0iMzAwIiB3aWR0aD0iMjIwIiBoZWlnaHQ9IjE3MCIgcng9IjQwIiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiAvPjxjaXJjbGUgY3g9IjI3NSIgY3k9IjI1NSIgcj0iNDIiIGZpbGw9IiMxRTVCNDUiIG9wYWNpdHk9IjEiIC8+PGxpbmUgeDE9IjI3NSIgeTE9IjI5MCIgeDI9IjI3NSIgeTI9IjMxMCIgc3Ryb2tlPSIjMUU1QjQ1IiBzdHJva2Utd2lkdGg9IjE4IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSIzNjUiIGN5PSIyNTUiIHI9IjQyIiBmaWxsPSIjMUU1QjQ1IiBvcGFjaXR5PSIxIiAvPjxsaW5lIHgxPSIzNjUiIHkxPSIyOTAiIHgyPSIzNjUiIHkyPSIzMTAiIHN0cm9rZT0iIzFFNUI0NSIgc3Ryb2tlLXdpZHRoPSIxOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMzk1IiByPSIxNiIgZmlsbD0iI0ZGRkZGRiIgb3BhY2l0eT0iMC43IiAvPjwvc3ZnPg==", "folder.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNFOEYwRUEiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxwYXRoIGQ9Ik0xOTAgMjYwIGgxMTAgbDI0IDM0IGgxMTYgYTE2IDE2IDAgMCAxIDE2IDE2IHYxMzAgYTE2IDE2IDAgMCAxIC0xNiAxNiBoLTI1MCBhMTYgMTYgMCAwIDEgLTE2IC0xNiB6IiBmaWxsPSIjMTIzQjJFIiBzdHJva2U9IiMxMjNCMkUiIHN0cm9rZS13aWR0aD0iMTgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48cmVjdCB4PSIyMTAiIHk9IjMzMCIgd2lkdGg9IjIyMCIgaGVpZ2h0PSIxNCIgcng9IjciIGZpbGw9IiNGRkZGRkYiIG9wYWNpdHk9IjAuNSIgLz48cmVjdCB4PSIyMTAiIHk9IjM2NSIgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxNCIgcng9IjciIGZpbGw9IiNGRkZGRkYiIG9wYWNpdHk9IjAuMzUiIC8+PC9zdmc+", "glass.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNFOEYwRUEiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxyZWN0IHg9IjI1MCIgeT0iMTcwIiB3aWR0aD0iMTQwIiBoZWlnaHQ9IjMwMCIgcng9IjI2IiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiAvPjxyZWN0IHg9IjI2OCIgeT0iMTg4IiB3aWR0aD0iMTA0IiBoZWlnaHQ9IjI2NCIgcng9IjE2IiBmaWxsPSIjRkZGRkZGIiBvcGFjaXR5PSIwLjkiIC8+PHJlY3QgeD0iMzAwIiB5PSIyMDUiIHdpZHRoPSI0MCIgaGVpZ2h0PSIxMCIgcng9IjUiIGZpbGw9IiMxMjNCMkUiIG9wYWNpdHk9IjEiIC8+PHBhdGggZD0iTTI0MCA1MDAgbDYwIC02MCBoNjAgbDYwIDYwIiBmaWxsPSJub25lIiBzdHJva2U9IiNDOTdCMkIiIHN0cm9rZS13aWR0aD0iMTQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48L3N2Zz4=", "headphones.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNGN0U4RTQiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxwYXRoIGQ9Ik0yMTAgMzQwIGExMTAgMTEwIDAgMCAxIDIyMCAwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxMjNCMkUiIHN0cm9rZS13aWR0aD0iMjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48cmVjdCB4PSIxODYiIHk9IjMzMCIgd2lkdGg9IjU4IiBoZWlnaHQ9IjExMCIgcng9IjI2IiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiAvPjxyZWN0IHg9IjM5NiIgeT0iMzMwIiB3aWR0aD0iNTgiIGhlaWdodD0iMTEwIiByeD0iMjYiIGZpbGw9IiMxMjNCMkUiIG9wYWNpdHk9IjEiIC8+PHJlY3QgeD0iMjAwIiB5PSIzNTAiIHdpZHRoPSIzMCIgaGVpZ2h0PSI3MCIgcng9IjE0IiBmaWxsPSIjQzk3QjJCIiBvcGFjaXR5PSIxIiAvPjxyZWN0IHg9IjQxMCIgeT0iMzUwIiB3aWR0aD0iMzAiIGhlaWdodD0iNzAiIHJ4PSIxNCIgZmlsbD0iI0M5N0IyQiIgb3BhY2l0eT0iMSIgLz48L3N2Zz4=", "holder.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNFRkVBRjYiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxyZWN0IHg9IjI0MCIgeT0iMTkwIiB3aWR0aD0iMTYwIiBoZWlnaHQ9IjI1MCIgcng9IjI2IiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiAvPjxyZWN0IHg9IjI1OCIgeT0iMjA4IiB3aWR0aD0iMTI0IiBoZWlnaHQ9IjE4MCIgcng9IjE0IiBmaWxsPSIjRkZGRkZGIiBvcGFjaXR5PSIwLjM1IiAvPjxwYXRoIGQ9Ik0yNDAgMjUwIHEtNDAgMCAtNDAgNDAgTTQwMCAyNTAgcTQwIDAgNDAgNDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFFNUI0NSIgc3Ryb2tlLXdpZHRoPSIxOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxwYXRoIGQ9Ik0zMjAgNDQwIHY1MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTIzQjJFIiBzdHJva2Utd2lkdGg9IjIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PHJlY3QgeD0iMjgwIiB5PSI0OTAiIHdpZHRoPSI4MCIgaGVpZ2h0PSIzMCIgcng9IjEyIiBmaWxsPSIjQzk3QjJCIiBvcGFjaXR5PSIxIiAvPjwvc3ZnPg==", "jars.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNFNkVERjUiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxjaXJjbGUgY3g9IjMwMCIgY3k9IjMzMCIgcj0iMTUwIiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiAvPjxjaXJjbGUgY3g9IjMwMCIgY3k9IjMzMCIgcj0iMTIwIiBmaWxsPSIjRkZGRkZGIiBvcGFjaXR5PSIwLjE4IiAvPjxyZWN0IHg9IjQ0MCIgeT0iMzEyIiB3aWR0aD0iMTUwIiBoZWlnaHQ9IjM4IiByeD0iMTkiIGZpbGw9IiMxRTVCNDUiIG9wYWNpdHk9IjEiIC8+PHBhdGggZD0iTTI1MCAyNTAgcTYwIC00MCAxMjAgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjE0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIG9wYWNpdHk9IjAuNSIvPjxyZWN0IHg9IjE4MCIgeT0iMzAwIiB3aWR0aD0iOTAiIGhlaWdodD0iMTkwIiByeD0iMjIiIGZpbGw9IiNGRkZGRkYiIG9wYWNpdHk9IjAuOSIgc3Ryb2tlPSIjMTIzQjJFIiBzdHJva2Utd2lkdGg9IjE0Ii8+PHJlY3QgeD0iMjkwIiB5PSIyNTAiIHdpZHRoPSIxMDAiIGhlaWdodD0iMjQwIiByeD0iMjIiIGZpbGw9IiNGRkZGRkYiIG9wYWNpdHk9IjAuOSIgc3Ryb2tlPSIjMTIzQjJFIiBzdHJva2Utd2lkdGg9IjE0Ii8+PHJlY3QgeD0iNDEwIiB5PSIzMjAiIHdpZHRoPSI4MCIgaGVpZ2h0PSIxNzAiIHJ4PSIyMCIgZmlsbD0iI0ZGRkZGRiIgb3BhY2l0eT0iMC45IiBzdHJva2U9IiMxMjNCMkUiIHN0cm9rZS13aWR0aD0iMTQiLz48cmVjdCB4PSIxODAiIHk9IjMwMCIgd2lkdGg9IjkwIiBoZWlnaHQ9IjM0IiByeD0iMTAiIGZpbGw9IiMxMjNCMkUiIG9wYWNpdHk9IjEiIC8+PHJlY3QgeD0iMjkwIiB5PSIyNTAiIHdpZHRoPSIxMDAiIGhlaWdodD0iMzQiIHJ4PSIxMCIgZmlsbD0iIzEyM0IyRSIgb3BhY2l0eT0iMSIgLz48cmVjdCB4PSI0MTAiIHk9IjMyMCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjMwIiByeD0iMTAiIGZpbGw9IiMxMjNCMkUiIG9wYWNpdHk9IjEiIC8+PC9zdmc+", "kettle.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNFOEYwRUEiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxwYXRoIGQ9Ik0yMTUgMzAwIGgxNTAgYTMwIDMwIDAgMCAxIDMwIDMwIHY5MCBhNjAgNjAgMCAwIDEgLTYwIDYwIGgtOTAgYTYwIDYwIDAgMCAxIC02MCAtNjAgdi05MCBhMzAgMzAgMCAwIDEgMzAgLTMwIHoiIGZpbGw9IiMxMjNCMkUiIHN0cm9rZT0iIzEyM0IyRSIgc3Ryb2tlLXdpZHRoPSIxOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxwYXRoIGQ9Ik0zOTUgMzMwIGw1NSAtNDUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzEyM0IyRSIgc3Ryb2tlLXdpZHRoPSIyMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxwYXRoIGQ9Ik0yMDUgMzUwIHEtNTUgMjAgLTUwIDgwIHE1IDQ1IDQ1IDUwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxMjNCMkUiIHN0cm9rZS13aWR0aD0iMjAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48cmVjdCB4PSIzMDAiIHk9IjI1NSIgd2lkdGg9IjkwIiBoZWlnaHQ9IjI2IiByeD0iMTIiIGZpbGw9IiMxRTVCNDUiIG9wYWNpdHk9IjEiIC8+PGNpcmNsZSBjeD0iNDMwIiBjeT0iNDcwIiByPSIxNiIgZmlsbD0iI0M5N0IyQiIgb3BhY2l0eT0iMSIgLz48L3N2Zz4=", "knives.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNFRkVBRjYiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxyZWN0IHg9IjE5MCIgeT0iMzgwIiB3aWR0aD0iMTgwIiBoZWlnaHQ9IjExMCIgcng9IjE2IiBmaWxsPSIjMUU1QjQ1IiBvcGFjaXR5PSIxIiAvPjxwYXRoIGQ9Ik0yNTAgMzgwIGwtMTggLTE1MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTIzQjJFIiBzdHJva2Utd2lkdGg9IjIwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PHBhdGggZD0iTTMyMCAzODAgbDEwIC0xNzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzEyM0IyRSIgc3Ryb2tlLXdpZHRoPSIyNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxyZWN0IHg9IjM2MCIgeT0iMzMwIiB3aWR0aD0iMjYiIGhlaWdodD0iMTYwIiByeD0iMTIiIGZpbGw9IiMxMjNCMkUiIG9wYWNpdHk9IjEiIC8+PC9zdmc+", "lamp.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNGN0U4RTQiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxwYXRoIGQ9Ik0zMDAgNDcwIGg5MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTIzQjJFIiBzdHJva2Utd2lkdGg9IjIwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PHBhdGggZD0iTTM0NSA0NzAgdi0xNDAgbC05MCAtODAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzEyM0IyRSIgc3Ryb2tlLXdpZHRoPSIxOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxwYXRoIGQ9Ik0yNTUgMjUwIGwtNTAgNDAgbDUwIDQwIHoiIGZpbGw9IiNDOTdCMkIiIHN0cm9rZT0iIzEyM0IyRSIgc3Ryb2tlLXdpZHRoPSIxOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxwYXRoIGQ9Ik0yMDUgMjkwIGwtMjAgOTAgTTIyNSAzMzAgbC0yMCA5MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQzk3QjJCIiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PC9zdmc+", "logo.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxOCIgZmlsbD0iIzEyM0IyRSIvPjxwYXRoIGQ9Ik0xOCAzMGgyOGwtNCAyMEgyMnoiIGZpbGw9IiNDOTdCMkIiLz48cGF0aCBkPSJNMjQgMzBhOCA4IDAgMCAxIDE2IDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0Y1RUJERCIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4=", "mop.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNFOEYwRUEiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxsaW5lIHgxPSIzMjAiIHkxPSIxODAiIHgyPSIzMjAiIHkyPSI0MDAiIHN0cm9rZT0iIzEyM0IyRSIgc3Ryb2tlLXdpZHRoPSIyMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTIzMCA0NzAgbDYwIC03MCBoNjAgbDYwIDcwIHoiIGZpbGw9IiMxRTVCNDUiIHN0cm9rZT0iIzEyM0IyRSIgc3Ryb2tlLXdpZHRoPSIxOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxwYXRoIGQ9Ik0yMTUgNDkwIGgyMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzEyM0IyRSIgc3Ryb2tlLXdpZHRoPSIxOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjE2MCIgcj0iMjYiIGZpbGw9IiNDOTdCMkIiIG9wYWNpdHk9IjEiIC8+PC9zdmc+", "notebook.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNGNUVCREQiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxyZWN0IHg9IjIyMCIgeT0iMTkwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjI3MCIgcng9IjE4IiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiAvPjxyZWN0IHg9IjI1MCIgeT0iMTkwIiB3aWR0aD0iMTQiIGhlaWdodD0iMjcwIiByeD0iNyIgZmlsbD0iI0ZGRkZGRiIgb3BhY2l0eT0iMC41IiAvPjxyZWN0IHg9IjMwMCIgeT0iMjQwIiB3aWR0aD0iOTAiIGhlaWdodD0iMTIiIHJ4PSI2IiBmaWxsPSIjRkZGRkZGIiBvcGFjaXR5PSIwLjgiIC8+PHJlY3QgeD0iMzAwIiB5PSIyODUiIHdpZHRoPSI5MCIgaGVpZ2h0PSIxMiIgcng9IjYiIGZpbGw9IiNGRkZGRkYiIG9wYWNpdHk9IjAuNiIgLz48cmVjdCB4PSIzMDAiIHk9IjMzMCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjEyIiByeD0iNiIgZmlsbD0iI0ZGRkZGRiIgb3BhY2l0eT0iMC40IiAvPjxyZWN0IHg9IjM2MCIgeT0iMTUwIiB3aWR0aD0iMTYiIGhlaWdodD0iMzQwIiByeD0iOCIgZmlsbD0iI0M5N0IyQiIgb3BhY2l0eT0iMSIgLz48L3N2Zz4=", "notes.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNGNUVCREQiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxwYXRoIGQ9Ik0xOTAgMjYwIGgxMTAgbDI0IDM0IGgxMTYgYTE2IDE2IDAgMCAxIDE2IDE2IHYxMzAgYTE2IDE2IDAgMCAxIC0xNiAxNiBoLTI1MCBhMTYgMTYgMCAwIDEgLTE2IC0xNiB6IiBmaWxsPSIjMTIzQjJFIiBzdHJva2U9IiMxMjNCMkUiIHN0cm9rZS13aWR0aD0iMTgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48cmVjdCB4PSIyMTAiIHk9IjMzMCIgd2lkdGg9IjIyMCIgaGVpZ2h0PSIxNCIgcng9IjciIGZpbGw9IiNGRkZGRkYiIG9wYWNpdHk9IjAuNSIgLz48cmVjdCB4PSIyMTAiIHk9IjM2NSIgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxNCIgcng9IjciIGZpbGw9IiNGRkZGRkYiIG9wYWNpdHk9IjAuMzUiIC8+PHJlY3QgeD0iMjIwIiB5PSIyNDAiIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiByeD0iMTAiIGZpbGw9IiNDOTdCMkIiIG9wYWNpdHk9IjEiIHRyYW5zZm9ybT0icm90YXRlKC04IDI4MC4wIDMwMC4wKSIgLz48cmVjdCB4PSIzMDAiIHk9IjI2MCIgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxMjAiIHJ4PSIxMCIgZmlsbD0iIzFFNUI0NSIgb3BhY2l0eT0iMSIgdHJhbnNmb3JtPSJyb3RhdGUoNiAzNjAuMCAzMjAuMCkiIC8+PHJlY3QgeD0iMjYwIiB5PSIzODAiIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiByeD0iMTAiIGZpbGw9IiMxMjNCMkUiIG9wYWNpdHk9IjEiIHRyYW5zZm9ybT0icm90YXRlKC00IDMyMC4wIDQ0MC4wKSIgLz48L3N2Zz4=", "organizer.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNFRkVBRjYiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxyZWN0IHg9IjE4MCIgeT0iMzAwIiB3aWR0aD0iMjgwIiBoZWlnaHQ9IjE1MCIgcng9IjE4IiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiAvPjxyZWN0IHg9IjIwMCIgeT0iMzIwIiB3aWR0aD0iNzAiIGhlaWdodD0iNjAiIHJ4PSIxMCIgZmlsbD0iI0ZGRkZGRiIgb3BhY2l0eT0iMC4zIiAvPjxyZWN0IHg9IjI4NSIgeT0iMzIwIiB3aWR0aD0iNzAiIGhlaWdodD0iNjAiIHJ4PSIxMCIgZmlsbD0iI0ZGRkZGRiIgb3BhY2l0eT0iMC4zIiAvPjxyZWN0IHg9IjM3MCIgeT0iMzIwIiB3aWR0aD0iNzAiIGhlaWdodD0iNjAiIHJ4PSIxMCIgZmlsbD0iI0ZGRkZGRiIgb3BhY2l0eT0iMC4zIiAvPjxyZWN0IHg9IjI0MCIgeT0iMjQwIiB3aWR0aD0iNDAiIGhlaWdodD0iNjAiIHJ4PSI4IiBmaWxsPSIjMUU1QjQ1IiBvcGFjaXR5PSIxIiAvPjxyZWN0IHg9IjMzMCIgeT0iMjIwIiB3aWR0aD0iNDAiIGhlaWdodD0iODAiIHJ4PSI4IiBmaWxsPSIjQzk3QjJCIiBvcGFjaXR5PSIxIiAvPjwvc3ZnPg==", "pan.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNGNUVCREQiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxjaXJjbGUgY3g9IjMwMCIgY3k9IjMzMCIgcj0iMTUwIiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiAvPjxjaXJjbGUgY3g9IjMwMCIgY3k9IjMzMCIgcj0iMTIwIiBmaWxsPSIjRkZGRkZGIiBvcGFjaXR5PSIwLjE4IiAvPjxyZWN0IHg9IjQ0MCIgeT0iMzEyIiB3aWR0aD0iMTUwIiBoZWlnaHQ9IjM4IiByeD0iMTkiIGZpbGw9IiMxRTVCNDUiIG9wYWNpdHk9IjEiIC8+PHBhdGggZD0iTTI1MCAyNTAgcTYwIC00MCAxMjAgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjE0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIG9wYWNpdHk9IjAuNSIvPjwvc3ZnPg==", "pens.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNGN0U4RTQiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxyZWN0IHg9IjIyMCIgeT0iMTkwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjI3MCIgcng9IjE4IiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiAvPjxyZWN0IHg9IjI1MCIgeT0iMTkwIiB3aWR0aD0iMTQiIGhlaWdodD0iMjcwIiByeD0iNyIgZmlsbD0iI0ZGRkZGRiIgb3BhY2l0eT0iMC41IiAvPjxyZWN0IHg9IjMwMCIgeT0iMjQwIiB3aWR0aD0iOTAiIGhlaWdodD0iMTIiIHJ4PSI2IiBmaWxsPSIjRkZGRkZGIiBvcGFjaXR5PSIwLjgiIC8+PHJlY3QgeD0iMzAwIiB5PSIyODUiIHdpZHRoPSI5MCIgaGVpZ2h0PSIxMiIgcng9IjYiIGZpbGw9IiNGRkZGRkYiIG9wYWNpdHk9IjAuNiIgLz48cmVjdCB4PSIzMDAiIHk9IjMzMCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjEyIiByeD0iNiIgZmlsbD0iI0ZGRkZGRiIgb3BhY2l0eT0iMC40IiAvPjxyZWN0IHg9IjM2MCIgeT0iMTUwIiB3aWR0aD0iMTYiIGhlaWdodD0iMzQwIiByeD0iOCIgZmlsbD0iI0M5N0IyQiIgb3BhY2l0eT0iMSIgLz48cmVjdCB4PSIyMzAiIHk9IjI0MCIgd2lkdGg9IjM0IiBoZWlnaHQ9IjIyMCIgcng9IjE3IiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiB0cmFuc2Zvcm09InJvdGF0ZSgxMiAyNDcuMCAzNTAuMCkiIC8+PHJlY3QgeD0iMzAwIiB5PSIyMjAiIHdpZHRoPSIzNCIgaGVpZ2h0PSIyNDAiIHJ4PSIxNyIgZmlsbD0iIzFFNUI0NSIgb3BhY2l0eT0iMSIgdHJhbnNmb3JtPSJyb3RhdGUoNiAzMTcuMCAzNDAuMCkiIC8+PHJlY3QgeD0iMzcwIiB5PSIyNDAiIHdpZHRoPSIzNCIgaGVpZ2h0PSIyMjAiIHJ4PSIxNyIgZmlsbD0iI0M5N0IyQiIgb3BhY2l0eT0iMSIgdHJhbnNmb3JtPSJyb3RhdGUoLTggMzg3LjAgMzUwLjApIiAvPjwvc3ZnPg==", "planner.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNFOEYwRUEiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxyZWN0IHg9IjIxMCIgeT0iMjAwIiB3aWR0aD0iMjIwIiBoZWlnaHQ9IjI2MCIgcng9IjE2IiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiAvPjxyZWN0IHg9IjI0MCIgeT0iMjMwIiB3aWR0aD0iMTYwIiBoZWlnaHQ9IjE5MCIgcng9IjgiIGZpbGw9IiNGRkZGRkYiIG9wYWNpdHk9IjAuOSIgLz48cmVjdCB4PSIyNTIiIHk9IjI0NCIgd2lkdGg9IjM4IiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iIzFFNUI0NSIgb3BhY2l0eT0iMC41NSIgLz48cmVjdCB4PSIzMDQiIHk9IjI0NCIgd2lkdGg9IjM4IiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iIzFFNUI0NSIgb3BhY2l0eT0iMC41NSIgLz48cmVjdCB4PSIzNTYiIHk9IjI0NCIgd2lkdGg9IjM4IiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iIzFFNUI0NSIgb3BhY2l0eT0iMC41NSIgLz48cmVjdCB4PSIyNTIiIHk9IjI4OCIgd2lkdGg9IjM4IiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iIzFFNUI0NSIgb3BhY2l0eT0iMC41NSIgLz48cmVjdCB4PSIzMDQiIHk9IjI4OCIgd2lkdGg9IjM4IiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iIzFFNUI0NSIgb3BhY2l0eT0iMC41NSIgLz48cmVjdCB4PSIzNTYiIHk9IjI4OCIgd2lkdGg9IjM4IiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iIzFFNUI0NSIgb3BhY2l0eT0iMC41NSIgLz48cmVjdCB4PSIyNTIiIHk9IjMzMiIgd2lkdGg9IjM4IiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iIzFFNUI0NSIgb3BhY2l0eT0iMC41NSIgLz48cmVjdCB4PSIzMDQiIHk9IjMzMiIgd2lkdGg9IjM4IiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iIzFFNUI0NSIgb3BhY2l0eT0iMC41NSIgLz48cmVjdCB4PSIzNTYiIHk9IjMzMiIgd2lkdGg9IjM4IiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iIzFFNUI0NSIgb3BhY2l0eT0iMC41NSIgLz48cmVjdCB4PSIyNTIiIHk9IjM3NiIgd2lkdGg9IjM4IiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iIzFFNUI0NSIgb3BhY2l0eT0iMC41NSIgLz48cmVjdCB4PSIzMDQiIHk9IjM3NiIgd2lkdGg9IjM4IiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iIzFFNUI0NSIgb3BhY2l0eT0iMC41NSIgLz48cmVjdCB4PSIzNTYiIHk9IjM3NiIgd2lkdGg9IjM4IiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iIzFFNUI0NSIgb3BhY2l0eT0iMC41NSIgLz48Y2lyY2xlIGN4PSIyMzAiIGN5PSIyMTUiIHI9IjEwIiBmaWxsPSIjQzk3QjJCIiBvcGFjaXR5PSIxIiAvPjxjaXJjbGUgY3g9IjIzMCIgY3k9IjI3NSIgcj0iMTAiIGZpbGw9IiNDOTdCMkIiIG9wYWNpdHk9IjEiIC8+PGNpcmNsZSBjeD0iMjMwIiBjeT0iMzM1IiByPSIxMCIgZmlsbD0iI0M5N0IyQiIgb3BhY2l0eT0iMSIgLz48Y2lyY2xlIGN4PSIyMzAiIGN5PSIzOTUiIHI9IjEwIiBmaWxsPSIjQzk3QjJCIiBvcGFjaXR5PSIxIiAvPjwvc3ZnPg==", "powerbank.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNFNkVERjUiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxyZWN0IHg9IjIzMCIgeT0iMTgwIiB3aWR0aD0iMTgwIiBoZWlnaHQ9IjI4MCIgcng9IjM0IiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiAvPjxyZWN0IHg9IjI2OCIgeT0iMjQwIiB3aWR0aD0iMTA0IiBoZWlnaHQ9IjYwIiByeD0iMTQiIGZpbGw9IiNGRkZGRkYiIG9wYWNpdHk9IjAuODUiIC8+PHJlY3QgeD0iMjU4IiB5PSIzMzAiIHdpZHRoPSI0MCIgaGVpZ2h0PSIxNCIgcng9IjciIGZpbGw9IiNDOTdCMkIiIG9wYWNpdHk9IjEiIC8+PHJlY3QgeD0iMjU4IiB5PSIzNjAiIHdpZHRoPSI0MCIgaGVpZ2h0PSIxNCIgcng9IjciIGZpbGw9IiNDOTdCMkIiIG9wYWNpdHk9IjEiIC8+PHJlY3QgeD0iMjU4IiB5PSIzOTAiIHdpZHRoPSI0MCIgaGVpZ2h0PSIxNCIgcng9IjciIGZpbGw9IiNDOTdCMkIiIG9wYWNpdHk9IjEiIC8+PHJlY3QgeD0iMzQwIiB5PSIzMjUiIHdpZHRoPSI0MCIgaGVpZ2h0PSI4MCIgcng9IjEwIiBmaWxsPSIjRkZGRkZGIiBvcGFjaXR5PSIwLjQiIC8+PC9zdmc+", "rack.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNGN0U4RTQiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxyZWN0IHg9IjE2MCIgeT0iMzMwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjE1MCIgcng9IjE4IiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiAvPjxwYXRoIGQ9Ik0xOTAgMzMwIHYtNzAgTTI1MCAzMzAgdi05MCBNMzEwIDMzMCB2LTkwIE0zNzAgMzMwIHYtNzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzEyM0IyRSIgc3Ryb2tlLXdpZHRoPSIxMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxwYXRoIGQ9Ik0yMDAgMzAwIGE0MCA0MCAwIDAgMSA4MCAwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxRTVCNDUiIHN0cm9rZS13aWR0aD0iMTQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48cGF0aCBkPSJNMjkwIDI4MCBhNTAgNTAgMCAwIDEgMTAwIDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFFNUI0NSIgc3Ryb2tlLXdpZHRoPSIxNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxyZWN0IHg9IjE4MCIgeT0iNDcwIiB3aWR0aD0iMjgwIiBoZWlnaHQ9IjE2IiByeD0iOCIgZmlsbD0iI0M5N0IyQiIgb3BhY2l0eT0iMSIgLz48L3N2Zz4=", "stand.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNFNkVERjUiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxyZWN0IHg9IjI1MCIgeT0iMjAwIiB3aWR0aD0iMTQwIiBoZWlnaHQ9IjIwMCIgcng9IjE4IiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiAvPjxyZWN0IHg9IjI2NiIgeT0iMjE2IiB3aWR0aD0iMTA4IiBoZWlnaHQ9IjE2OCIgcng9IjEyIiBmaWxsPSIjRkZGRkZGIiBvcGFjaXR5PSIwLjM1IiAvPjxwYXRoIGQ9Ik0yNTAgNDIwIGw3MCA2MCBsNzAgLTYwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxRTVCNDUiIHN0cm9rZS13aWR0aD0iMjAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48L3N2Zz4=", "tape.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNFRkVBRjYiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjMzMCIgcj0iMTQwIiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiAvPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjMzMCIgcj0iODAiIGZpbGw9IiNGRkZGRkYiIG9wYWNpdHk9IjAuODUiIC8+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMzMwIiByPSIyNiIgZmlsbD0iI0M5N0IyQiIgb3BhY2l0eT0iMSIgLz48cmVjdCB4PSI0MzAiIHk9IjQwMCIgd2lkdGg9IjEyMCIgaGVpZ2h0PSIyNiIgcng9IjEyIiBmaWxsPSIjQzk3QjJCIiBvcGFjaXR5PSIxIiAvPjxwYXRoIGQ9Ik00NjAgNDAwIHYtMzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0M5N0IyQiIgc3Ryb2tlLXdpZHRoPSIxMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjwvc3ZnPg==", "tools.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNGNUVCREQiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxyZWN0IHg9IjE4MCIgeT0iMjcwIiB3aWR0aD0iMjgwIiBoZWlnaHQ9IjE5MCIgcng9IjIwIiBmaWxsPSIjMTIzQjJFIiBvcGFjaXR5PSIxIiAvPjxyZWN0IHg9IjIwMCIgeT0iMjkwIiB3aWR0aD0iMjQwIiBoZWlnaHQ9IjkwIiByeD0iMTIiIGZpbGw9IiNGRkZGRkYiIG9wYWNpdHk9IjAuMjUiIC8+PHJlY3QgeD0iMjE1IiB5PSIzMDAiIHdpZHRoPSIzMCIgaGVpZ2h0PSI3MCIgcng9IjEwIiBmaWxsPSIjMUU1QjQ1IiBvcGFjaXR5PSIxIiAvPjxyZWN0IHg9IjI3NSIgeT0iMzAwIiB3aWR0aD0iMzAiIGhlaWdodD0iNzAiIHJ4PSIxMCIgZmlsbD0iI0M5N0IyQiIgb3BhY2l0eT0iMSIgLz48cmVjdCB4PSIzMzUiIHk9IjMwMCIgd2lkdGg9IjMwIiBoZWlnaHQ9IjcwIiByeD0iMTAiIGZpbGw9IiMxRTVCNDUiIG9wYWNpdHk9IjEiIC8+PHJlY3QgeD0iMzk1IiB5PSIzMDAiIHdpZHRoPSIzMCIgaGVpZ2h0PSI3MCIgcng9IjEwIiBmaWxsPSIjQzk3QjJCIiBvcGFjaXR5PSIxIiAvPjxwYXRoIGQ9Ik0yMDAgNDMwIGgyNDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIxMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBvcGFjaXR5PSIwLjQiLz48L3N2Zz4=", "vacuum.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjQwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY0MCIgcng9IjAiIGZpbGw9IiNGNUVCREQiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIzMzAiIHI9IjIwNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC41NSIvPjxyZWN0IHg9IjMwMCIgeT0iMjAwIiB3aWR0aD0iNDAiIGhlaWdodD0iMjIwIiByeD0iMjAiIGZpbGw9IiMxMjNCMkUiIG9wYWNpdHk9IjEiIC8+PHJlY3QgeD0iMjMwIiB5PSI0MTAiIHdpZHRoPSIxODAiIGhlaWdodD0iNjAiIHJ4PSIxOCIgZmlsbD0iIzFFNUI0NSIgb3BhY2l0eT0iMSIgLz48cGF0aCBkPSJNMjMwIDQ3MCBxLTMwIDQwIDIwIDUwIGgxNjAgcTUwIC0xMCAyMCAtNTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzEyM0IyRSIgc3Ryb2tlLXdpZHRoPSIxNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjE4MCIgcj0iMjIiIGZpbGw9IiNDOTdCMkIiIG9wYWNpdHk9IjEiIC8+PC9zdmc+"};
 const imgUrl = f => IMGS[f] || f;
 </script>
 <script>
-/* مُختار — متجر ثابت بيشتغل من غير سيرفر */
+/* مُختار — متجر كيوريتد أفلييت، ملف ثابت بيشتغل من غير سيرفر */
 const $ = (s, r = document) => r.querySelector(s);
 const app = $("#app");
-const money = n => n.toLocaleString("en-US") + " ج";
 const byId = id => PRODUCTS.find(p => p.id === +id);
 const catName = id => (CATS.find(c => c.id === id) || {}).name || "";
+const partnerName = p => (STORE.partners[p.store] || {}).name || "";
+const partnerLink = p => p.link || ((STORE.partners[p.store] || {}).search || "") + encodeURIComponent(p.q || p.name);
 
-/* ---------- أيقونات SVG (بدل الإيموجي عشان تظهر على كل الأجهزة) ---------- */
 const ICON = {
-  truck: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#1E5B45" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17.5" cy="18" r="1.6"/></svg>',
-  cash: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#1E5B45" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="19" height="12" rx="2.5"/><circle cx="12" cy="12" r="2.6"/></svg>',
-  back: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#1E5B45" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h11a4 4 0 0 1 0 8h-5"/><path d="M8 5 4 9l4 4"/></svg>',
-  cart: '<svg viewBox="0 0 24 24" width="46" height="46" fill="none" stroke="#6B7A72" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.5 12h11L21 7H6"/></svg>',
-  check: '<svg viewBox="0 0 24 24" width="46" height="46" fill="none" stroke="#2E7D5B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12.5 3 3 6-6.5"/></svg>',
-  empty: '<svg viewBox="0 0 24 24" width="46" height="46" fill="none" stroke="#6B7A72" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 9.5h.01M15 9.5h.01"/></svg>'
+  out: '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>',
+  eye: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#1E5B45" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6-10-6-10-6z"/><circle cx="12" cy="12" r="2.6"/></svg>',
+  tag: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#1E5B45" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 12.6 12 21.2 3 12.2V3h9.2l8.4 8.4a1.7 1.7 0 0 1 0 1.2z"/><circle cx="7.8" cy="7.8" r="1.3"/></svg>',
+  shield: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#1E5B45" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5.5c0 4.4-3 8-7 9.5-4-1.5-7-5.1-7-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg>',
+  arrow: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg>'
 };
 
-/* ---------- cart ---------- */
-let cart = {};
-try { cart = JSON.parse(localStorage.getItem("mokhtar_cart") || "{}"); } catch (e) { cart = {}; }
-const saveCart = () => localStorage.setItem("mokhtar_cart", JSON.stringify(cart));
-const cartCount = () => Object.values(cart).reduce((a, b) => a + b, 0);
-const cartItems = () => Object.keys(cart).map(id => ({ p: byId(id), q: cart[id] })).filter(x => x.p);
-const subtotal = () => cartItems().reduce((s, x) => s + x.p.price * x.q, 0);
-
-function addToCart(id, qty = 1) {
-  cart[id] = (cart[id] || 0) + qty;
-  saveCart(); paintCartBtn();
-  toast("تمت الإضافة للسلة ✓");
-}
-function setQty(id, q) {
-  if (q <= 0) delete cart[id]; else cart[id] = q;
-  saveCart(); paintCartBtn(); render();
-}
-
-/* ---------- helpers ---------- */
-function toast(msg) {
-  let t = $("#toast");
-  if (!t) { t = document.createElement("div"); t.id = "toast"; t.className = "toast"; document.body.appendChild(t); }
-  t.textContent = msg; t.classList.add("on");
-  clearTimeout(window.__tt); window.__tt = setTimeout(() => t.classList.remove("on"), 1900);
-}
-function paintCartBtn() {
-  const n = cartCount();
-  const el = $("#cartn"); if (el) { el.textContent = n; el.style.display = n ? "grid" : "none"; }
-}
-function productCard(p) {
-  const off = p.was ? Math.round((1 - p.price / p.was) * 100) : 0;
+function card(p) {
   return `<a class="cardp" href="#/p/${p.id}">
     <div class="ph"><img src="${imgUrl(p.img)}" alt="${p.name}" loading="lazy">
-      ${off ? `<span class="badge">خصم <bdi dir="ltr">${off}%</bdi></span>` : ""}</div>
+      <span class="badge src">${partnerName(p)}</span></div>
     <div class="body">
       <div class="nm">${p.name}</div>
-      <div class="pr"><b>${money(p.price)}</b>${p.was ? `<s>${money(p.was)}</s>` : ""}</div>
+      <div class="cap">${p.caption}</div>
+      <div class="go">شوف على ${partnerName(p)} ${ICON.out}</div>
     </div></a>`;
 }
-function grid(list) { return `<div class="grid">${list.map(productCard).join("")}</div>`; }
+const grid = list => `<div class="grid">${list.map(card).join("")}</div>`;
 
-/* ---------- views ---------- */
 function viewHome() {
-  const featured = PRODUCTS.slice(0, 8);
   return `
   <section class="hero"><div class="card">
-    <h1>حاجات مختارة، سعر واضح،<br>وتوصيل لكل مصر</h1>
-    <p>${STORE.tagline}<br>دفع عند الاستلام • استرجاع خلال ١٤ يوم</p>
-    <a class="cta" href="#/c/home">اتفرج على المنتجات ←</a>
+    <h1>بنختار، وإنت تختار</h1>
+    <p>${STORE.tagline}<br>مفيش مخزن ومفيش أسعار من عندنا — بنوديك على المتجر الأصلي.</p>
+    <a class="cta" href="#/c/home">اتفرج على الاختيارات ${ICON.arrow}</a>
     <div class="dots"></div>
   </div></section>
   <div class="trust">
-    <div><span>${ICON.truck}</span>توصيل ٢–٤ أيام</div>
-    <div><span>${ICON.cash}</span>دفع عند الاستلام</div>
-    <div><span>${ICON.back}</span>استرجاع ١٤ يوم</div>
+    <div><span>${ICON.eye}</span>اختيار مش كتالوج</div>
+    <div><span>${ICON.tag}</span>السعر من المتجر</div>
+    <div><span>${ICON.shield}</span>شراء من المصدر</div>
   </div>
+  <div class="disclose">${ICON.tag}<div>${STORE.disclosure} <a href="#/page/how">اعرف أكتر</a></div></div>
   <h2 class="sec">الأقسام</h2>
-  <div class="chips">${CATS.map(c => `<a class="chip" href="#/c/${c.id}">${c.name}</a>`).join("")}</div>
-  <h2 class="sec">الأكثر طلبًا <a href="#/c/all">شوف الكل ←</a></h2>
-  ${grid(featured)}`;
+  <div class="chips">${CATS.map(c => `<a class="chip" href="#/c/${c.id}">${c.name}</a>`).join("")}<a class="chip" href="#/ours">منتجاتنا</a></div>
+  <h2 class="sec">مختارين الأسبوع ده <a href="#/c/all">شوف الكل ←</a></h2>
+  ${grid(PRODUCTS.slice(0, 8))}
+  <h2 class="sec">منتجاتنا <a href="#/ours">الكل ←</a></h2>
+  ${grid2(OURS.slice(0, 2))}`;
+}
+
+function grid2(list) {
+  return `<div class="grid">${list.map(o => `<a class="cardp own" href="${o.link}" target="_blank" rel="noopener">
+    <div class="ph"><img src="${imgUrl(o.img)}" alt="${o.name}" loading="lazy"><span class="badge ownb">منتجنا</span></div>
+    <div class="body"><div class="nm">${o.name}</div><div class="cap">${o.desc}</div>
+    <div class="go">${o.cta} ${ICON.out}</div></div></a>`).join("")}</div>`;
 }
 
 function viewCat(cat) {
   const list = cat === "all" ? PRODUCTS : PRODUCTS.filter(p => p.cat === cat);
-  return `<a class="back" href="#/">→ الرئيسية</a>
-  <h2 class="sec">${cat === "all" ? "كل المنتجات" : catName(cat)} <span class="note">${list.length} منتج</span></h2>
+  return `<a class="back" href="#/">${ICON.arrow} الرئيسية</a>
+  <h2 class="sec">${cat === "all" ? "كل الاختيارات" : catName(cat)} <span class="note">${list.length} منتج</span></h2>
   <div class="chips">${CATS.map(c => `<a class="chip ${c.id === cat ? "on" : ""}" href="#/c/${c.id}">${c.name}</a>`).join("")}</div>
-  ${grid(list)}`;
+  ${grid(list)}
+  <div class="disclose">${ICON.tag}<div>${STORE.disclosure}</div></div>`;
 }
 
 function viewProduct(id) {
   const p = byId(id); if (!p) return viewMissing();
-  const off = p.was ? Math.round((1 - p.price / p.was) * 100) : 0;
-  const related = PRODUCTS.filter(x => x.cat === p.cat && x.id !== p.id).slice(0, 4);
-  return `<a class="back" href="#/c/${p.cat}">→ ${catName(p.cat)}</a>
+  const rel = PRODUCTS.filter(x => x.cat === p.cat && x.id !== p.id).slice(0, 4);
+  return `<a class="back" href="#/c/${p.cat}">${ICON.arrow} ${catName(p.cat)}</a>
   <div class="pd">
     <div class="ph"><img src="${imgUrl(p.img)}" alt="${p.name}"></div>
     <h1>${p.name}</h1>
-    <div class="price"><b>${money(p.price)}</b>${p.was ? `<s>${money(p.was)}</s>` : ""}${off ? `<span class="off">خصم <bdi dir="ltr">${off}%</bdi></span>` : ""}</div>
-    <p class="desc">${p.short}</p>
-    <ul class="specs">${p.specs.map(s => `<li>${s}</li>`).join("")}</ul>
-    <div class="btnrow">
-      <button class="btn" onclick="addToCart(${p.id});location.hash='#/cart'">اشتري دلوقتي</button>
-      <button class="btn ghost" onclick="addToCart(${p.id})">أضف للسلة</button>
-    </div>
-    <div class="page" style="margin-top:18px">
-      <p class="note">الشحن بيتحسب في صفحة الطلب حسب المحافظة (من ٧٥ ج). الدفع عند الاستلام متاح. لو المنتج وصلك فيه عيب، استبداله مجاني خلال ١٤ يوم.</p>
-    </div>
+    <p class="desc">${p.caption}</p>
+    <div class="why"><b>ليه اخترناه</b><span>منتج بنستخدمه أو بنشوفه بيتكرر، ومفيش فيه تعقيد في التركيب أو الصيانة.</span></div>
+    <a class="btn alt" href="${partnerLink(p)}" target="_blank" rel="noopener nofollow sponsored">شوف السعر على ${partnerName(p)} ${ICON.out}</a>
+    <p class="note" style="margin-top:10px">السعر والتوفر بيتغيروا على المتجر الأصلي، فإحنا مش بنعرضهم هنا. الشراء والتوصيل والضمان على ${partnerName(p)} مباشرة.</p>
+    <div class="disclose">${ICON.tag}<div>${STORE.disclosure}</div></div>
   </div>
-  ${related.length ? `<h2 class="sec">حاجات تانية من نفس القسم</h2>${grid(related)}` : ""}`;
+  ${rel.length ? `<h2 class="sec">اختيارات تانية في نفس القسم</h2>${grid(rel)}` : ""}`;
 }
 
-function viewCart() {
-  const items = cartItems();
-  if (!items.length) return `<div class="empty"><div class="big">${ICON.cart}</div>السلة فاضية<br><a class="btn" style="max-width:240px;margin:18px auto 0" href="#/c/all">ابدأ التسوق</a></div>`;
-  const sub = subtotal();
-  return `<a class="back" href="#/">→ الرئيسية</a>
-  <h2 class="sec">السلة (${cartCount()})</h2>
-  ${items.map(x => `<div class="citem">
-    <img src="${imgUrl(x.p.img)}" alt="">
-    <div class="info">
-      <div class="nm">${x.p.name}</div>
-      <div class="pr">${money(x.p.price * x.q)}</div>
-      <div class="qty"><button onclick="setQty(${x.p.id},${x.q + 1})">+</button><span>${x.q}</span><button onclick="setQty(${x.p.id},${x.q - 1})">−</button></div>
-    </div>
-    <div><div class="rm" onclick="setQty(${x.p.id},0)">حذف</div></div>
-  </div>`).join("")}
-  <div class="totals">
-    <div class="r"><span>إجمالي المنتجات</span><span>${money(sub)}</span></div>
-    <div class="r"><span>الشحن</span><span>${sub >= STORE.freeShippingOver ? "مجاني" : "بيتحسب في الخطوة الجاية"}</span></div>
-    <div class="r big"><span>الإجمالي المبدئي</span><span>${money(sub)}</span></div>
-  </div>
-  <a class="btn" href="#/checkout">كمّل الطلب ←</a>`;
-}
-
-function viewCheckout() {
-  const items = cartItems();
-  if (!items.length) return viewCart();
-  const sub = subtotal();
-  const freeShip = sub >= STORE.freeShippingOver;
-  return `<a class="back" href="#/cart">→ السلة</a>
-  <h2 class="sec">بيانات الطلب</h2>
-  <form id="orderform" novalidate>
-    <div class="field"><label>الاسم بالكامل</label><input name="name" autocomplete="name" placeholder="مثال: أحمد محمد"><div class="err">اكتب اسمك</div></div>
-    <div class="field"><label>رقم الموبايل (واتساب)</label><input name="phone" inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx"><div class="err">رقم غير صحيح — لازم ١١ رقم يبدأ بـ 01</div></div>
-    <div class="field"><label>المحافظة</label><select name="zone">${STORE.zones.map(z => `<option value="${z.id}">${z.name} — شحن ${z.fee} ج</option>`).join("")}</select><div class="err">اختار المحافظة</div></div>
-    <div class="field"><label>العنوان بالتفصيل</label><textarea name="addr" rows="2" placeholder="المدينة، الشارع، رقم العمارة، الدور، علامة مميزة"></textarea><div class="err">اكتب عنوان واضح</div></div>
-    <div class="field"><label>ملاحظات (اختياري)</label><input name="notes" placeholder="وقت مناسب للتوصيل، لون، مقاس…"></div>
-    <div class="totals">
-      <div class="r"><span>المنتجات (${cartCount()})</span><span>${money(sub)}</span></div>
-      <div class="r"><span>الشحن</span><span id="shipv">${freeShip ? "مجاني" : "—"}</span></div>
-      <div class="r big"><span>الإجمالي</span><span id="totv">${money(sub)}</span></div>
-    </div>
-    <p class="note" style="margin-bottom:14px">الدفع عند الاستلام. الشحن مجاني فوق ${money(STORE.freeShippingOver)}. بعد ما تبعت الطلب، بنأكده على واتساب في نفس اليوم قبل ما يتشحن.</p>
-    <button class="btn alt" type="submit">أرسل الطلب على واتساب</button>
-  </form>`;
-}
-
-function viewDone(order) {
-  return `<div class="page" style="text-align:center;margin-top:26px">
-    <div style="display:flex;justify-content:center">${ICON.check}</div>
-    <h3 style="font-size:19px">الطلب اتجهّز</h3>
-    <p class="note">افتح واتساب وابعت الرسالة الجاهزة. لو الواتساب مش فتح، اضغط «انسخ الطلب» وابعته لأي رقم من أرقام المتجر.</p>
-    <div style="text-align:right;background:var(--sand);border-radius:14px;padding:12px;margin:14px 0;font-size:13.5px;white-space:pre-wrap" id="ordtext">${order}</div>
-    <div class="btnrow">
-      <a class="btn" href="https://wa.me/${STORE.whatsapp}?text=${encodeURIComponent(order)}" target="_blank" rel="noopener">افتح واتساب</a>
-      <button class="btn ghost" onclick="navigator.clipboard.writeText(document.getElementById('ordtext').innerText).then(()=>toast('تم النسخ ✓'))">انسخ الطلب</button>
-    </div>
-    <p class="note" style="margin-top:14px"><a href="#/" style="color:var(--acc);font-weight:700">رجوع للمتجر</a></p>
-  </div>`;
+function viewOurs() {
+  return `<a class="back" href="#/">${ICON.arrow} الرئيسية</a>
+  <h2 class="sec">منتجاتنا</h2>
+  <p class="note" style="margin-bottom:14px">حاجات من صنعنا أو إعدادنا — الهامش هنا كامل، والسعر بنقوله في الرسايل.</p>
+  ${grid2(OURS)}`;
 }
 
 const PAGES = {
-  shipping: { t: "الشحن والتوصيل", b: `<p>بنشحن لكل محافظات مصر عن طريق شركة شحن بتوصل لباب البيت.</p>
-    <h3>المدة</h3><ul><li>القاهرة والجيزة: ٢–٣ أيام عمل</li><li>باقي المحافظات: ٣–٥ أيام عمل</li></ul>
-    <h3>التكلفة</h3><ul>${STORE.zones.map(z => `<li>${z.name}: ${z.fee} ج</li>`).join("")}</ul>
-    <p>الشحن مجاني على الطلبات فوق ${money(STORE.freeShippingOver)}.</p>
-    <h3>قبل الشحن</h3><p>بنأكد كل طلب على واتساب (الاسم والعنوان والمنتج) قبل ما يتشحن، عشان توصلك الحاجة الصح من أول مرة.</p>` },
-  returns: { t: "الاستبدال والاسترجاع", b: `<p>عندك ١٤ يوم من يوم الاستلام.</p>
-    <h3>الاستبدال</h3><ul><li>لو المنتج فيه عيب مصنع أو وصل غلط: استبدال مجاني والإرجاع علينا.</li><li>لو غيّرت رأيك: المنتج لازم يكون مقفول وبحالته، والشحن على العميل.</li></ul>
-    <h3>الاسترجاع</h3><ul><li>بعد استلام المنتج ومراجعته، بنرجّع المبلغ كاش أو تحويل (InstaPay / محفظة) خلال ٥ أيام عمل.</li></ul>
-    <h3>اللي مش بينفع يترجع</h3><ul><li>منتجات العناية الشخصية المفتوحة.</li><li>أي منتج اتستخدم أو اتضرر بعد الاستلام.</li></ul>` },
-  privacy: { t: "سياسة الخصوصية", b: `<p>بناخد منك ٤ حاجات بس: الاسم، رقم الموبايل، العنوان، والملاحظات اللي تكتبها.</p>
-    <h3>بنستخدمها في إيه</h3><ul><li>تأكيد الطلب وشحنه.</li><li>التواصل معاك بخصوص الطلب أو الاستبدال.</li></ul>
-    <p>مش بنبيع بياناتك ومش بنبعت رسائل دعائية من غير موافقتك.</p>` },
-  about: { t: "مين إحنا", b: `<p>مُختار متجر صغير بيختار عدد محدود من المنتجات اللي بتستخدم كل يوم، ويجيبها من موردين معروفين، ويبيعها بسعر واضح مع ضمان استرجاع.</p>
-    <p>فكرة المتجر: بدل ما تلف على ١٠ صفحات وتقارن، بنختارلك حاجة واحدة كويسة في كل خانة.</p>` }
+  how: { t: "إزاي المتجر بيكسب", b: `<p>${STORE.disclosure}</p>
+    <h3>يعني إيه أفلييت</h3>
+    <p>إحنا مسجلين في برامج العمولة الرسمية للمتاجر (نون وجوميا). لما تدوس على لينك منتج وتشتري، المتجر بيدفع لنا نسبة صغيرة من قيمة الطلب.</p>
+    <h3>إيه اللي مش بنعمله</h3>
+    <ul><li>مش بنرفع السعر على العميل. السعر اللي بتدفعه هو سعر المتجر نفسه.</li>
+    <li>مش بنبيع بياناتك ولا بنبعت رسايل من غير موافقتك.</li>
+    <li>مش بننشر صور أو أوصاف من المتاجر — الكلام والصورة من عندنا.</li></ul>
+    <h3>ليه بنختار عدد قليل</h3>
+    <p>لأننا بنختبر الفكرة مش بنبيع كل حاجة. الاختيار القليل أسهل في المتابعة وأصدق في النصيحة.</p>` },
+  privacy: { t: "الخصوصية", b: `<p>المتجر ده صفحة ثابتة، مفيش تسجيل ومفيش حساب.</p>
+    <h3>بناخد منك إيه</h3><p>ولا حاجة. مفيش فورم ولا كوكيز تتبع من عندنا.</p>
+    <h3>المتاجر التانية</h3><p>لما تدوس على لينك منتج، بتنتقل لمتجر تاني وبيبقى ليه سياسة خصوصية خاصة بيه.</p>` },
+  about: { t: "مين إحنا", b: `<p>مُختار مش متجر بضاعة. ده اختيار شخصي لعدد صغير من الحاجات اللي بتتستخدم كل يوم، مع كلام واضح عن ليه اخترناها.</p>
+    <p>الشراء بيتم من المتجر الأصلي — نون أو جوميا — عشان التوصيل والضمان والاسترجاع يبقوا عليهم، وإنت تتعامل مع جهة معروفة.</p>` }
 };
 function viewPage(slug) {
   const pg = PAGES[slug]; if (!pg) return viewMissing();
-  return `<a class="back" href="#/">→ الرئيسية</a><div class="page"><h3 style="font-size:19px;margin-top:0">${pg.t}</h3>${pg.b}</div>`;
+  return `<a class="back" href="#/">${ICON.arrow} الرئيسية</a><div class="page"><h3 style="font-size:19px;margin-top:0">${pg.t}</h3>${pg.b}</div>`;
 }
-function viewMissing() { return `<div class="empty"><div class="big">${ICON.empty}</div>الصفحة مش موجودة<br><a class="btn" style="max-width:220px;margin:18px auto 0" href="#/">الرئيسية</a></div>`; }
+function viewMissing() { return `<div class="empty"><div class="big">?</div>الصفحة مش موجودة<br><a class="btn" style="max-width:220px;margin:18px auto 0" href="#/">الرئيسية</a></div>`; }
 
-/* ---------- checkout submit ---------- */
-function submitOrder(e) {
-  e.preventDefault();
-  const f = e.target, d = Object.fromEntries(new FormData(f));
-  let bad = false;
-  const mark = (name, ok) => { const el = f.querySelector(`[name="${name}"]`).closest(".field"); el.classList.toggle("bad", !ok); if (!ok) bad = true; };
-  mark("name", (d.name || "").trim().length >= 3);
-  mark("phone", /^01[0-9]{9}$/.test((d.phone || "").replace(/\s|-/g, "")));
-  mark("addr", (d.addr || "").trim().length >= 10);
-  if (bad) { toast("راجع الحقول المعلّمة"); return; }
-  const zone = STORE.zones.find(z => z.id === d.zone);
-  const sub = subtotal();
-  const ship = sub >= STORE.freeShippingOver ? 0 : zone.fee;
-  const items = cartItems();
-  const lines = items.map(x => `• ${x.p.name} × ${x.q} = ${money(x.p.price * x.q)}`).join("\n");
-  const order = `طلب جديد من ${STORE.name}\n\n${lines}\n\nالمنتجات: ${money(sub)}\nالشحن (${zone.name}): ${ship ? money(ship) : "مجاني"}\nالإجمالي: ${money(sub + ship)}\nالدفع: عند الاستلام\n\nالاسم: ${d.name}\nالموبايل: ${d.phone}\nالعنوان: ${d.addr}, ${zone.name}${d.notes ? `\nملاحظات: ${d.notes}` : ""}`;
-  cart = {}; saveCart(); paintCartBtn();
-  location.hash = "#/done";
-  setTimeout(() => { app.innerHTML = viewDone(order); window.scrollTo(0, 0); }, 0);
-}
-
-/* ---------- router ---------- */
 function render() {
   const h = location.hash.replace(/^#\/?/, "");
   const [seg, arg] = h.split("/");
@@ -470,27 +380,14 @@ function render() {
   if (!seg) html = viewHome();
   else if (seg === "c") html = viewCat(arg || "all");
   else if (seg === "p") html = viewProduct(arg);
-  else if (seg === "cart") html = viewCart();
-  else if (seg === "checkout") html = viewCheckout();
+  else if (seg === "ours") html = viewOurs();
   else if (seg === "page") html = viewPage(arg);
   else html = viewMissing();
   app.innerHTML = html;
-  paintCartBtn();
-  const f = $("#orderform"); if (f) f.addEventListener("submit", submitOrder);
-  if (seg === "checkout") {
-    const sel = $("#orderform [name=zone]");
-    const upd = () => {
-      const sub = subtotal(), z = STORE.zones.find(x => x.id === sel.value);
-      const ship = sub >= STORE.freeShippingOver ? 0 : z.fee;
-      $("#shipv").textContent = ship ? money(ship) : "مجاني";
-      $("#totv").textContent = money(sub + ship);
-    };
-    sel.addEventListener("change", upd); upd();
-  }
   window.scrollTo(0, 0);
 }
 window.addEventListener("hashchange", render);
-window.addEventListener("DOMContentLoaded", () => { render(); paintCartBtn(); });
+window.addEventListener("DOMContentLoaded", render);
 
 </script>
 </body>
