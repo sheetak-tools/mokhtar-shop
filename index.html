@@ -159,12 +159,12 @@ footer a{font-weight:600}
 
 <footer><div class="wrap">
   <div class="fl">
-    <a href="#/page/how">إزاي بنشتغل</a>
+    <a href="#/page/how">إزاي بنكسب</a>
     <a href="#/page/privacy">الخصوصية</a>
     <a href="#/page/about">مين إحنا</a>
     <a href="#/ours">منتجاتنا</a>
   </div>
-  <div class="fdis">بنحوّلك على المتجر الرسمي — السعر والدفع والتوصيل هناك.</div>
+  <div class="fdis">بناخد عمولة من المتجر الرسمي من غير ما نزيد سعر العميل.</div>
   <div>© 2026 مُختار — كل الحقوق محفوظة.</div>
 </div></footer>
 
@@ -174,10 +174,11 @@ const STORE = {
   name: "مُختار",
   tagline: "بنختار حاجات نستخدمها فعلاً، ونحوّلك على مكان الشراء الرسمي.",
   // سطر الشفافية — لازم يفضل ظاهر
-  disclosure: "بنحوّلك على المتجر الرسمي، والسعر والدفع والتوصيل هناك.",
+  disclosure: "لما تشتري من لينك في المتجر، المتجر بيدفع لنا نسبة صغيرة من قيمة الطلب. السعر اللي بتدفعه هو نفسه سعر المتجر — مفيش أي زيادة.",
   partners: {
-    noon:  { name: "نون",   search: "https://www.noon.com/egypt-ar/search/?q=" },
-    jumia: { name: "جوميا", search: "https://www.jumia.com.eg/catalog/?q=" }
+    noon:  { name: "نون",   search: "https://www.noon.com/egypt-ar/search/?q=",
+             track: "&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF63ac1e126013&utm_source=C1000264L&adjust_deeplink_js=1" },
+    jumia: { name: "جوميا", search: "https://www.jumia.com.eg/catalog/?q=", track: "" }
   }
 };
 
@@ -187,8 +188,8 @@ const CATS = [
   { id: "office", name: "مكتب وشغل" }
 ];
 
-// لينك المنتج: دلوقتي بيوصل لصفحة بحث على المتجر.
-// بعد ما الحساب يتفعّل، بنحط هنا اللينك المتتبَّع المباشر بدل صفحة البحث.
+// لينك المنتج: صفحة بحث على نون + بارامترات التتبع بتاعة حساب الأفلييت.
+// لو حبيت لينك منتج معيّن بدل البحث، حط اللينك في p.link وهو بياخد الأولوية.
 const PRODUCTS = [
   { id:1, cat:"home", name:"كاتيل كهرباء ١.٧ لتر", img:"kettle.svg", store:"noon", q:"electric kettle 1.7",
     caption:"بيغلي في ٤ دقايق، وبيفصل لوحده. اختار ستانلس من جوه عشان الطعم ما يتغيرش." },
@@ -286,7 +287,7 @@ const app = $("#app");
 const byId = id => PRODUCTS.find(p => p.id === +id);
 const catName = id => (CATS.find(c => c.id === id) || {}).name || "";
 const partnerName = p => (STORE.partners[p.store] || {}).name || "";
-const partnerLink = p => p.link || ((STORE.partners[p.store] || {}).search || "") + encodeURIComponent(p.q || p.name);
+const partnerLink = p => { const pt = STORE.partners[p.store] || {}; return p.link || ((pt.search || "") + encodeURIComponent(p.q || p.name) + (pt.track || "")); };
 
 const ICON = {
   out: '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>',
@@ -371,11 +372,11 @@ function viewOurs() {
 
 const PAGES = {
   how: { t: "إزاي بنشتغل", b: `<p>${STORE.disclosure}</p>
-    <h3>إحنا بنختار مش بنبيع</h3>
-    <p>مفيش مخزن ومفيش عربية توصيل. بنختار حاجات بنستخدمها أو شوفناها بتتكرر، ونكتب ليه اخترناها، وبعد كده بنوديك على المتجر الرسمي اللي بيبيعها.</p>
+    <h3>إزاي بنكسب</h3>
+    <p>إحنا مسجلين في برنامج العمولة الرسمي لموقع نون. لما تدوس على لينك منتج هنا وتشتري، نون بيدفع لنا نسبة صغيرة من قيمة الطلب — من غير ما السعر يزيد عليك جنيه.</p>
     <h3>إيه اللي مش بنعمله</h3>
-    <ul><li>مش بنعرض سعر — السعر بيتغير كل يوم، والصح إنك تشوفه على المتجر نفسه لحظة الشراء.</li>
-    <li>مش بنستلم فلوس ولا بنشحن — الدفع والتوصيل والضمان والاسترجاع كلهم على المتجر.</li>
+    <ul><li>مش بنرفع السعر ومش بنحط سعر من عندنا — السعر اللي بتشوفه هو سعر نون نفسه.</li>
+    <li>مش بنستلم فلوس منك ومش بنشحن — الدفع والتوصيل والضمان والاسترجاع كلهم على نون.</li>
     <li>مش بنبيع بياناتك ولا بنبعت رسايل من غير موافقتك.</li>
     <li>مش بننشر صور أو أوصاف من المتاجر — الكلام والصورة من عندنا.</li></ul>
     <h3>ليه عدد قليل</h3>
