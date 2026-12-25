@@ -146,6 +146,13 @@ footer a{font-weight:600}
 .pd .btn.alt{margin-top:2px}
 .fdis{font-size:12px;color:#7A8A82;margin:6px 0 8px;line-height:1.7}
 
+/* أزرار الشراء من متجرين */
+.buyrow{display:grid;gap:10px;margin-top:4px}
+.btn.nn{border-color:#1E5B45;color:#1E5B45}
+.btn.jm{border-color:#F68B1E;color:#B25A00}
+.btn.jm svg{stroke:#B25A00}
+.badge.src{background:#1E5B45}
+
 </style>
 </head>
 <body>
@@ -191,55 +198,55 @@ const CATS = [
 // لينك المنتج: صفحة بحث على نون + بارامترات التتبع بتاعة حساب الأفلييت.
 // لو حبيت لينك منتج معيّن بدل البحث، حط اللينك في p.link وهو بياخد الأولوية.
 const PRODUCTS = [
-  { id:1, cat:"home", name:"كاتيل كهرباء ١.٧ لتر", img:"kettle.svg", store:"noon", q:"electric kettle 1.7",
+  { id:1, cat:"home", name:"كاتيل كهرباء ١.٧ لتر", img:"kettle.svg", store:"noon", jlink:"https://jmia.io/NVGH9yL", q:"electric kettle 1.7",
     caption:"بيغلي في ٤ دقايق، وبيفصل لوحده. اختار ستانلس من جوه عشان الطعم ما يتغيرش." },
-  { id:2, cat:"home", name:"إير فراير ٥ لتر", img:"airfryer.svg", store:"noon", q:"air fryer 5 liter",
+  { id:2, cat:"home", name:"إير فراير ٥ لتر", img:"airfryer.svg", store:"noon", jlink:"https://jmia.io/h5GxgD7", q:"air fryer 5 liter",
     caption:"بتوفر زيت ومكان في المطبخ. ٥ لتر يكفي أسرة ٤ أفراد، والسلة اللي بتتفصل أسهل في الغسيل." },
-  { id:3, cat:"home", name:"خلاط يدوي", img:"blender.svg", store:"noon", q:"hand blender",
+  { id:3, cat:"home", name:"خلاط يدوي", img:"blender.svg", store:"noon", jlink:"https://jmia.io/6Dci4cp", q:"hand blender",
     caption:"أسهل من الخلاط الكبير للشوربة والعصير، وبيتشال في درج. خد اللي فيه سرعتين على الأقل." },
-  { id:4, cat:"home", name:"طقم برطمانات تخزين ٣ قطع", img:"jars.svg", store:"noon", q:"glass storage jars set",
+  { id:4, cat:"home", name:"طقم برطمانات تخزين ٣ قطع", img:"jars.svg", store:"noon", jlink:"https://jmia.io/93iOBES", q:"glass storage jars set",
     caption:"للتوابل والبون والبقوليات. الغطا السيليكون هو اللي بيفرق، مش شكل البرطمان." },
-  { id:5, cat:"home", name:"مكنسة عصا لاسلكية", img:"vacuum.svg", store:"noon", q:"cordless stick vacuum",
+  { id:5, cat:"home", name:"مكنسة عصا لاسلكية", img:"vacuum.svg", store:"noon", jlink:"https://jmia.io/f4I6gbK", q:"cordless stick vacuum",
     caption:"لتنضيف سريع كل يوم، مش بديل عن المكنسة الكبيرة. بص على مدة البطارية قبل السعر." },
   { id:6, cat:"home", name:"ممسحة دوّارة مع دلو عصر", img:"mop.svg", store:"noon", q:"spin mop bucket",
     caption:"العصر بالقدم بيوفر انحناء الظهر. اتأكد إن الذراع تلسكوبي عشان طولك." },
-  { id:7, cat:"home", name:"طقم سكاكين ٣ قطع + حامل", img:"knives.svg", store:"noon", q:"knife set with block",
+  { id:7, cat:"home", name:"طقم سكاكين ٣ قطع + حامل", img:"knives.svg", store:"noon", jlink:"https://jmia.io/Z4E9L0J", q:"knife set with block",
     caption:"سكينة كبيرة وصغيرة ومقص تقطيع. الحامل الخشبي بيحمي الحد من الخبط." },
-  { id:8, cat:"home", name:"رف تخزين أطباق ستانلس", img:"rack.svg", store:"noon", q:"dish drying rack stainless",
+  { id:8, cat:"home", name:"رف تخزين أطباق ستانلس", img:"rack.svg", store:"noon", jlink:"https://jmia.io/6YqjuFj", q:"dish drying rack stainless",
     caption:"بيشيل الأطباق والكوبايات في مساحة قليلة. صينية تجميع المية أهم من الشكل." },
 
-  { id:9, cat:"mobile", name:"باور بانك ٢٠٠٠٠ مللي أمبير", img:"powerbank.svg", store:"noon", q:"power bank 20000mah",
+  { id:9, cat:"mobile", name:"باور بانك ٢٠٠٠٠ مللي أمبير", img:"powerbank.svg", store:"noon", jlink:"https://jmia.io/MnbIkgl", q:"power bank 20000mah",
     caption:"بيشحن الموبايل ٤ مرات تقريبًا. خد اللي فيه PD عشان يشحن بسرعة مش بس يشحن." },
-  { id:10, cat:"mobile", name:"كابل شحن مضفّر Type-C", img:"cable.svg", store:"noon", q:"type c braided cable",
+  { id:10, cat:"mobile", name:"كابل شحن مضفّر Type-C", img:"cable.svg", store:"noon", jlink:"https://jmia.io/oqH43Fs", q:"type c braided cable",
     caption:"المضفّر بيعيش أكتر من العادي عند الرأس. ١ متر كافي للشاحن جنب السرير." },
-  { id:11, cat:"mobile", name:"شاحن سريع ٢٠ وات", img:"charger.svg", store:"noon", q:"20w fast charger type c",
+  { id:11, cat:"mobile", name:"شاحن سريع ٢٠ وات", img:"charger.svg", store:"noon", jlink:"https://jmia.io/3xfEaEF", q:"20w fast charger type c",
     caption:"حجم صغير ورأس بيتطبق. ٢٠ وات كفاية للموبايل، ومش محتاج أكتر منه." },
-  { id:12, cat:"mobile", name:"سماعات بلوتوث لاسلكية", img:"earbuds.svg", store:"noon", q:"wireless earbuds bluetooth",
+  { id:12, cat:"mobile", name:"سماعات بلوتوث لاسلكية", img:"earbuds.svg", store:"noon", jlink:"https://jmia.io/5dqnxx9", q:"wireless earbuds bluetooth",
     caption:"للمكالمات والمشي. بص على مقاومة العرق لو هتستخدمها في الجيم." },
-  { id:13, cat:"mobile", name:"حامل موبايل للعربية", img:"holder.svg", store:"noon", q:"car phone holder vent",
+  { id:13, cat:"mobile", name:"حامل موبايل للعربية", img:"holder.svg", store:"noon", jlink:"https://jmia.io/DXB3O9r", q:"car phone holder vent",
     caption:"بيتثبت على فتحة التكييف من غير لزق. المطاط في الفكوك هو اللي بيمنع الرجرجة." },
-  { id:14, cat:"mobile", name:"سكرين حماية ٩H", img:"glass.svg", store:"noon", q:"tempered glass screen protector",
+  { id:14, cat:"mobile", name:"سكرين حماية ٩H", img:"glass.svg", store:"noon", jlink:"https://jmia.io/2r2vXh5", q:"tempered glass screen protector",
     caption:"أرخص من تصليح شاشة. اتأكد من موديل موبايلك بالظبط قبل ما تطلب." },
   { id:15, cat:"mobile", name:"ستاند موبايل للمكتب", img:"stand.svg", store:"noon", q:"phone stand desk",
     caption:"بيرفع الموبايل لمستوى العين، وبيوفر رقبتك في المكالمات الطويلة." },
-  { id:16, cat:"mobile", name:"سماعة رأس سلكية", img:"headphones.svg", store:"noon", q:"wired headphones",
+  { id:16, cat:"mobile", name:"سماعة رأس سلكية", img:"headphones.svg", store:"noon", jlink:"https://jmia.io/dO9oUJg", q:"wired headphones",
     caption:"لما تكون مش عايز تشحن حاجة. السلك لسه أضمن في الاجتماعات الطويلة." },
 
-  { id:17, cat:"office", name:"نوتبوك A5 غلاف صلب", img:"notebook.svg", store:"noon", q:"a5 hardcover notebook",
+  { id:17, cat:"office", name:"نوتبوك A5 غلاف صلب", img:"notebook.svg", store:"noon", jlink:"https://jmia.io/YHdyqdI", q:"a5 hardcover notebook",
     caption:"بيفتح مسطحة على المكتب، وده اللي يخلي الكتابة مريحة. ١٢٠ ورقة كفاية لشهرين." },
-  { id:18, cat:"office", name:"طقم أقلام جل ٣ ألوان", img:"pens.svg", store:"noon", q:"gel pens set",
+  { id:18, cat:"office", name:"طقم أقلام جل ٣ ألوان", img:"pens.svg", store:"noon", jlink:"https://jmia.io/hapPmfB", q:"gel pens set",
     caption:"حبر سريع الجفاف ما بيسيحش على الورق. ٠.٧ هو المقاس اللي ينفع لكل حاجة." },
-  { id:19, cat:"office", name:"منظّم مكتب بثلاث خانات", img:"organizer.svg", store:"noon", q:"desk organizer",
+  { id:19, cat:"office", name:"منظّم مكتب بثلاث خانات", img:"organizer.svg", store:"noon", jlink:"https://jmia.io/emcGBYf", q:"desk organizer",
     caption:"بيلم الأقلام والمشابك في حاجة واحدة، والمكتب بيبقى أهدى للعين." },
-  { id:20, cat:"office", name:"أجندة ٢٠٢٧ يوم بصفحة", img:"planner.svg", store:"noon", q:"2027 daily planner",
+  { id:20, cat:"office", name:"أجندة ٢٠٢٧ يوم بصفحة", img:"planner.svg", store:"noon", jlink:"https://jmia.io/DI7zOR1", q:"2027 daily planner",
     caption:"صفحة لكل يوم وخطة شهر. الورق ٨٠ جرام عشان القلم ما يبانش من الضهر." },
-  { id:21, cat:"office", name:"لمبة مكتب LED", img:"lamp.svg", store:"noon", q:"led desk lamp",
+  { id:21, cat:"office", name:"لمبة مكتب LED", img:"lamp.svg", store:"noon", jlink:"https://jmia.io/qdVrGo0", q:"led desk lamp",
     caption:"إضاءة قابلة للتعديل بتريّح العين في الشغل بالليل. خد اللي فيها ٣ درجات لون." },
-  { id:22, cat:"office", name:"حافظة ملفات A4", img:"folder.svg", store:"noon", q:"a4 document folder",
+  { id:22, cat:"office", name:"حافظة ملفات A4", img:"folder.svg", store:"noon", jlink:"https://jmia.io/7ersPCF", q:"a4 document folder",
     caption:"لأوراق الشغل والفواتير. اللي فيها فواصل أحسن من كيس بلاستيك." },
-  { id:23, cat:"office", name:"آلة حاسبة علمية", img:"calc.svg", store:"noon", q:"scientific calculator",
+  { id:23, cat:"office", name:"آلة حاسبة علمية", img:"calc.svg", store:"noon", jlink:"https://jmia.io/Y9wNCkg", q:"scientific calculator",
     caption:"مش للجمع والطرح بس — فيها الدوال اللي بتستخدمها في الدراسة والشغل." },
-  { id:24, cat:"office", name:"لاصقات ملاحظات ملوّنة", img:"notes.svg", store:"noon", q:"sticky notes set",
+  { id:24, cat:"office", name:"لاصقات ملاحظات ملوّنة", img:"notes.svg", store:"noon", jlink:"https://jmia.io/Yb3Hfga", q:"sticky notes set",
     caption:"أرخص طريقة تفتكر حاجة. ٣ مقاسات في علبة واحدة تغطي المكتب كله." }
 ];
 
@@ -287,6 +294,8 @@ const app = $("#app");
 const byId = id => PRODUCTS.find(p => p.id === +id);
 const catName = id => (CATS.find(c => c.id === id) || {}).name || "";
 const partnerName = p => (STORE.partners[p.store] || {}).name || "";
+const hasJ = p => !!p.jlink;
+const storeLabel = p => hasJ(p) ? "نون وجوميا" : partnerName(p);
 const partnerLink = p => { const pt = STORE.partners[p.store] || {}; return p.link || ((pt.search || "") + encodeURIComponent(p.q || p.name) + (pt.track || "")); };
 
 const ICON = {
@@ -300,11 +309,11 @@ const ICON = {
 function card(p) {
   return `<a class="cardp" href="#/p/${p.id}">
     <div class="ph"><img src="${imgUrl(p.img)}" alt="${p.name}" loading="lazy">
-      <span class="badge src">${partnerName(p)}</span></div>
+      <span class="badge src">${storeLabel(p)}</span></div>
     <div class="body">
       <div class="nm">${p.name}</div>
       <div class="cap">${p.caption}</div>
-      <div class="go">شوف على ${partnerName(p)} ${ICON.out}</div>
+      <div class="go">شوف على ${storeLabel(p)} ${ICON.out}</div>
     </div></a>`;
 }
 const grid = list => `<div class="grid">${list.map(card).join("")}</div>`;
@@ -356,8 +365,11 @@ function viewProduct(id) {
     <h1>${p.name}</h1>
     <p class="desc">${p.caption}</p>
     <div class="why"><b>ليه اخترناه</b><span>منتج بنستخدمه أو بنشوفه بيتكرر، ومفيش فيه تعقيد في التركيب أو الصيانة.</span></div>
-    <a class="btn alt" href="${partnerLink(p)}" target="_blank" rel="noopener nofollow sponsored">شوف السعر على ${partnerName(p)} ${ICON.out}</a>
-    <p class="note" style="margin-top:10px">السعر والتوفر بيتغيروا على المتجر الأصلي، فإحنا مش بنعرضهم هنا. الشراء والتوصيل والضمان على ${partnerName(p)} مباشرة.</p>
+    <div class="buyrow">
+      <a class="btn alt nn" href="${partnerLink(p)}" target="_blank" rel="noopener nofollow sponsored">شوف السعر على نون ${ICON.out}</a>
+      ${hasJ(p) ? `<a class="btn alt jm" href="${p.jlink}" target="_blank" rel="noopener nofollow sponsored">شوف السعر على جوميا ${ICON.out}</a>` : ""}
+    </div>
+    <p class="note" style="margin-top:10px">السعر والتوفر بيتغيروا على المتجر الأصلي، فإحنا مش بنعرضهم هنا. الشراء والتوصيل والضمان على المتجر اللي تختاره مباشرة${hasJ(p) ? "، والمنتج موجود على نون وجوميا والاختيار ليك" : ""}.</p>
     <div class="disclose">${ICON.tag}<div>${STORE.disclosure}</div></div>
   </div>
   ${rel.length ? `<h2 class="sec">اختيارات تانية في نفس القسم</h2>${grid(rel)}` : ""}`;
@@ -373,10 +385,10 @@ function viewOurs() {
 const PAGES = {
   how: { t: "إزاي بنشتغل", b: `<p>${STORE.disclosure}</p>
     <h3>إزاي بنكسب</h3>
-    <p>إحنا مسجلين في برنامج العمولة الرسمي لموقع نون. لما تدوس على لينك منتج هنا وتشتري، نون بيدفع لنا نسبة صغيرة من قيمة الطلب — من غير ما السعر يزيد عليك جنيه.</p>
+    <p>إحنا مسجلين في برنامجي العمولة الرسميين بتاع نون وجوميا (JForce). لما تدوس على لينك منتج هنا وتشتري، المتجر بيدفع لنا نسبة صغيرة من قيمة الطلب — من غير ما السعر يزيد عليك جنيه.</p>
     <h3>إيه اللي مش بنعمله</h3>
-    <ul><li>مش بنرفع السعر ومش بنحط سعر من عندنا — السعر اللي بتشوفه هو سعر نون نفسه.</li>
-    <li>مش بنستلم فلوس منك ومش بنشحن — الدفع والتوصيل والضمان والاسترجاع كلهم على نون.</li>
+    <ul><li>مش بنرفع السعر ومش بنحط سعر من عندنا — السعر اللي بتشوفه هو سعر المتجر نفسه.</li>
+    <li>مش بنستلم فلوس منك ومش بنشحن — الدفع والتوصيل والضمان والاسترجاع كلهم على المتجر اللي بتشتري منه.</li>
     <li>مش بنبيع بياناتك ولا بنبعت رسايل من غير موافقتك.</li>
     <li>مش بننشر صور أو أوصاف من المتاجر — الكلام والصورة من عندنا.</li></ul>
     <h3>ليه عدد قليل</h3>
